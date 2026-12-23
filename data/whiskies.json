@@ -1,0 +1,838 @@
+[
+  {
+    "id": 1,
+    "name": "格蘭菲迪 12 年",
+    "nameEn": "Glenfiddich 12 Year Old",
+    "distillery": "格蘭菲迪酒廠（Glenfiddich）",
+    "country": "蘇格蘭",
+    "region": "斯貝賽",
+    "type": "單一麥芽",
+    "age": 12,
+    "abv": 40,
+    "cask": ["美國波本桶", "歐洲雪莉桶"],
+    "ingredients": "發芽大麥、羅比杜泉（Robbie Dhu）泉水、酵母",
+    "process": "以小型銅製壺式蒸餾器二次蒸餾，分別在美國橡木桶與歐洲橡木桶中熟成至少 12 年，最後在大型橡木桶（Solera Vat）中融合。",
+    "quality": "全球銷量名列前茅的單一麥芽，風格穩定、價格親民，常被當作入門單一麥芽的標準款。",
+    "peat": 0,
+    "body": 2,
+    "flavors": ["果香", "蜂蜜", "香草", "麥芽"],
+    "notes": {
+      "nose": "新鮮西洋梨、青蘋果與淡淡花香",
+      "palate": "奶油般的麥芽甜、蜂蜜與香草，口感圓潤",
+      "finish": "中短、乾淨，帶微微橡木香"
+    },
+    "serving": {
+      "glass": "聞香杯（Glencairn）",
+      "temperature": "室溫 18–20°C",
+      "water": "純飲即可；想更柔和可加約酒量 1/5 的常溫水（約 5:1）",
+      "styles": ["純飲", "加水", "Highball"],
+      "tip": "做 Highball 時用 1:3 的比例兌冰蘇打水，果香會更明顯。"
+    },
+    "prices": [
+      { "channel": "全聯", "price": 1150, "date": "2026-12" },
+      { "channel": "家樂福", "price": 1199, "date": "2026-12" },
+      { "channel": "好市多", "price": 1089, "date": "2026-12" },
+      { "channel": "橡木桶洋酒", "price": 1200, "date": "2026-12" }
+    ],
+    "reviews": [
+      { "user": "麥芽小白", "rating": 4, "text": "第一支買的單一麥芽，梨子香很明顯，不嗆，很適合入門。", "date": "2026-09-12" },
+      { "user": "Highball 控", "rating": 4, "text": "加蘇打水超清爽，夏天必備。", "date": "2026-10-03" },
+      { "user": "老酒鬼阿德", "rating": 3, "text": "很穩，但喝多了會覺得有點單調。", "date": "2026-11-20" }
+    ],
+    "color": "#e0b04f",
+    "beginner": true,
+    "featured": true
+  },
+  {
+    "id": 2,
+    "name": "麥卡倫 12 年雪莉桶",
+    "nameEn": "The Macallan 12 Years Old Sherry Oak",
+    "distillery": "麥卡倫酒廠（The Macallan）",
+    "country": "蘇格蘭",
+    "region": "斯貝賽",
+    "type": "單一麥芽",
+    "age": 12,
+    "abv": 40,
+    "cask": ["西班牙雪莉桶"],
+    "ingredients": "發芽大麥、水、酵母",
+    "process": "使用體型特別小的銅製蒸餾器，取得濃郁的新酒；全程在經雪莉酒浸潤過的歐洲橡木桶中熟成。",
+    "quality": "以「雪莉桶熟成」聞名，酒液顏色來自橡木桶本身，被視為雪莉桶風格的代表酒廠之一。",
+    "peat": 0,
+    "body": 4,
+    "flavors": ["雪莉", "乾果", "辛香", "巧克力"],
+    "notes": {
+      "nose": "葡萄乾、無花果、太妃糖與淡淡薑香",
+      "palate": "厚實圓潤，乾果、肉桂、黑巧克力層層展開",
+      "finish": "中長，帶有甜香料與橡木"
+    },
+    "serving": {
+      "glass": "聞香杯（Glencairn）",
+      "temperature": "室溫 18–20°C",
+      "water": "建議先純飲，再滴 2–3 滴水讓乾果香打開",
+      "styles": ["純飲", "加水"],
+      "tip": "倒好後靜置 5 分鐘再喝，香氣會更完整。"
+    },
+    "prices": [
+      { "channel": "家樂福", "price": 2980, "date": "2026-12" },
+      { "channel": "好市多", "price": 2799, "date": "2026-12" },
+      { "channel": "橡木桶洋酒", "price": 3100, "date": "2026-12" },
+      { "channel": "機場免稅店", "price": 2650, "date": "2026-12" }
+    ],
+    "reviews": [
+      { "user": "雪莉桶愛好者", "rating": 5, "text": "乾果和巧克力的感覺很迷人，送禮自喝都好。", "date": "2026-08-30" },
+      { "user": "小資品飲", "rating": 3, "text": "好喝，但這個價位有其他選擇。", "date": "2026-10-11" }
+    ],
+    "color": "#b3612a",
+    "beginner": true,
+    "featured": true
+  },
+  {
+    "id": 3,
+    "name": "格蘭利威 12 年",
+    "nameEn": "The Glenlivet 12 Year Old",
+    "distillery": "格蘭利威酒廠（The Glenlivet）",
+    "country": "蘇格蘭",
+    "region": "斯貝賽",
+    "type": "單一麥芽",
+    "age": 12,
+    "abv": 40,
+    "cask": ["美國橡木桶", "歐洲橡木桶"],
+    "ingredients": "發芽大麥、喬西井（Josie's Well）泉水、酵母",
+    "process": "使用高瘦的燈籠型蒸餾器，讓酒體輕盈細緻；於美國與歐洲橡木桶熟成。",
+    "quality": "蘇格蘭最早取得合法執照的酒廠之一，風格清新優雅，是斯貝賽產區的經典範本。",
+    "peat": 0,
+    "body": 2,
+    "flavors": ["果香", "花香", "柑橘", "香草"],
+    "notes": {
+      "nose": "鳳梨、柑橘與夏日花香",
+      "palate": "清爽滑順，香草與蜂蜜甜感",
+      "finish": "短而清新，略帶杏仁"
+    },
+    "serving": {
+      "glass": "聞香杯（Glencairn）或鬱金香杯",
+      "temperature": "室溫 18–20°C，夏天可略冰",
+      "water": "可加約 5:1 的常溫水",
+      "styles": ["純飲", "加水", "加冰", "Highball"],
+      "tip": "很適合做成 Highball，再放一片檸檬皮。"
+    },
+    "prices": [
+      { "channel": "全聯", "price": 999, "date": "2026-12" },
+      { "channel": "家樂福", "price": 1050, "date": "2026-12" },
+      { "channel": "好市多", "price": 959, "date": "2026-12" }
+    ],
+    "reviews": [
+      { "user": "麥芽小白", "rating": 4, "text": "比想像中清爽很多，有花香，女生朋友也喜歡。", "date": "2026-07-18" },
+      { "user": "下班一杯", "rating": 4, "text": "CP 值高，常備酒。", "date": "2026-11-02" }
+    ],
+    "color": "#e8c15a",
+    "beginner": true,
+    "featured": false
+  },
+  {
+    "id": 4,
+    "name": "拉弗格 10 年",
+    "nameEn": "Laphroaig 10 Year Old",
+    "distillery": "拉弗格酒廠（Laphroaig）",
+    "country": "蘇格蘭",
+    "region": "艾雷島",
+    "type": "單一麥芽",
+    "age": 10,
+    "abv": 40,
+    "cask": ["美國波本桶"],
+    "ingredients": "部分以自家地板發麥、泥煤煙燻的大麥、水、酵母",
+    "process": "保留傳統地板發麥，用艾雷島泥煤燻烤麥芽，帶來強烈藥水與煙燻味；在波本桶中熟成。",
+    "quality": "重泥煤風格的代表作，愛的人非常愛，被形容成「藥水味」「消毒水味」，是許多人的泥煤啟蒙酒。",
+    "peat": 5,
+    "body": 4,
+    "flavors": ["泥煤", "煙燻", "海鹽", "香草"],
+    "notes": {
+      "nose": "濃烈煙燻、碘酒、海草與營火",
+      "palate": "厚重泥煤、海鹽，底層有香草甜",
+      "finish": "非常長，煙燻久久不散"
+    },
+    "serving": {
+      "glass": "聞香杯（Glencairn）",
+      "temperature": "室溫 18–20°C",
+      "water": "建議加約 4:1 的水，煙燻會變柔、甜味浮出",
+      "styles": ["純飲", "加水", "Highball"],
+      "tip": "第一次喝先聞一下再決定，煙燻 Highball 也很受歡迎。"
+    },
+    "prices": [
+      { "channel": "家樂福", "price": 1350, "date": "2026-12" },
+      { "channel": "好市多", "price": 1259, "date": "2026-12" },
+      { "channel": "橡木桶洋酒", "price": 1400, "date": "2026-12" }
+    ],
+    "reviews": [
+      { "user": "泥煤怪獸", "rating": 5, "text": "一打開整個房間都是營火味，愛死。", "date": "2026-06-21" },
+      { "user": "麥芽小白", "rating": 2, "text": "真的是藥水味……我還沒準備好。", "date": "2026-09-14" },
+      { "user": "老酒鬼阿德", "rating": 4, "text": "加點水後甜味出來，平衡很多。", "date": "2026-10-28" }
+    ],
+    "color": "#d9a441",
+    "beginner": false,
+    "featured": true
+  },
+  {
+    "id": 5,
+    "name": "樂加維林 16 年",
+    "nameEn": "Lagavulin 16 Year Old",
+    "distillery": "樂加維林酒廠（Lagavulin）",
+    "country": "蘇格蘭",
+    "region": "艾雷島",
+    "type": "單一麥芽",
+    "age": 16,
+    "abv": 43,
+    "cask": ["橡木桶（含雪莉風味桶）"],
+    "ingredients": "泥煤煙燻大麥、水、酵母",
+    "process": "以緩慢的蒸餾速度取得厚實酒體，熟成 16 年，讓泥煤與甜感融合得更圓潤。",
+    "quality": "艾雷島重泥煤中以「厚實、圓潤」著稱，被許多酒評視為泥煤威士忌的經典標竿。",
+    "peat": 4,
+    "body": 5,
+    "flavors": ["泥煤", "煙燻", "雪莉", "乾果"],
+    "notes": {
+      "nose": "濃郁煙燻、海風、雪莉甜與乾果",
+      "palate": "厚實油潤，泥煤與麥芽甜交織",
+      "finish": "極長，煙燻、海鹽與甜香料"
+    },
+    "serving": {
+      "glass": "聞香杯（Glencairn）",
+      "temperature": "室溫 18–20°C",
+      "water": "建議純飲，或只加 1–2 滴水",
+      "styles": ["純飲", "加水"],
+      "tip": "適合冬天睡前慢慢喝，一小杯就很滿足。"
+    },
+    "prices": [
+      { "channel": "家樂福", "price": 2890, "date": "2026-12" },
+      { "channel": "橡木桶洋酒", "price": 2950, "date": "2026-12" },
+      { "channel": "機場免稅店", "price": 2700, "date": "2026-12" }
+    ],
+    "reviews": [
+      { "user": "泥煤怪獸", "rating": 5, "text": "泥煤酒的天花板之一，煙燻很圓潤不刺。", "date": "2026-05-09" },
+      { "user": "雪莉桶愛好者", "rating": 4, "text": "喜歡雪莉甜和煙燻的平衡。", "date": "2026-09-30" }
+    ],
+    "color": "#a8541f",
+    "beginner": false,
+    "featured": true
+  },
+  {
+    "id": 6,
+    "name": "雅柏 10 年",
+    "nameEn": "Ardbeg 10 Years Old",
+    "distillery": "雅柏酒廠（Ardbeg）",
+    "country": "蘇格蘭",
+    "region": "艾雷島",
+    "type": "單一麥芽",
+    "age": 10,
+    "abv": 46,
+    "cask": ["美國波本桶"],
+    "ingredients": "重度泥煤煙燻大麥、水、酵母",
+    "process": "蒸餾器上裝有淨化器（purifier），讓重泥煤中帶有細緻果香；以 46% 裝瓶、不經冷凝過濾。",
+    "quality": "非冷凝過濾、高酒精度裝瓶，保留更多風味油脂，泥煤強烈卻帶有柑橘與甜感。",
+    "peat": 5,
+    "body": 4,
+    "flavors": ["泥煤", "煙燻", "柑橘", "辛香"],
+    "notes": {
+      "nose": "強烈煙燻、檸檬皮、黑胡椒",
+      "palate": "爆發性泥煤，接著是柑橘、太妃糖與咖啡",
+      "finish": "長，煙燻與辛香"
+    },
+    "serving": {
+      "glass": "聞香杯（Glencairn）",
+      "temperature": "室溫 18–20°C",
+      "water": "46% 較高，建議加約 3:1 的水",
+      "styles": ["純飲", "加水", "Highball"],
+      "tip": "加水後會出現更多柑橘和甜味。"
+    },
+    "prices": [
+      { "channel": "家樂福", "price": 1850, "date": "2026-12" },
+      { "channel": "好市多", "price": 1749, "date": "2026-12" },
+      { "channel": "橡木桶洋酒", "price": 1900, "date": "2026-12" }
+    ],
+    "reviews": [
+      { "user": "泥煤怪獸", "rating": 5, "text": "泥煤很猛但不髒，尾韻的柑橘很漂亮。", "date": "2026-08-08" },
+      { "user": "下班一杯", "rating": 4, "text": "加水後變得很好喝。", "date": "2026-10-19" }
+    ],
+    "color": "#e6c770",
+    "beginner": false,
+    "featured": false
+  },
+  {
+    "id": 7,
+    "name": "泰斯卡 10 年",
+    "nameEn": "Talisker 10 Year Old",
+    "distillery": "泰斯卡酒廠（Talisker）",
+    "country": "蘇格蘭",
+    "region": "島嶼區",
+    "type": "單一麥芽",
+    "age": 10,
+    "abv": 45.8,
+    "cask": ["美國橡木桶"],
+    "ingredients": "泥煤煙燻大麥、水、酵母",
+    "process": "位於斯開島海邊，使用特殊造型的蒸餾器與蟲桶冷凝，造就胡椒般的辛辣口感。",
+    "quality": "「海洋型」威士忌代表，中度泥煤加上黑胡椒辛香，風格非常鮮明。",
+    "peat": 3,
+    "body": 4,
+    "flavors": ["煙燻", "海鹽", "辛香", "果香"],
+    "notes": {
+      "nose": "海風、海鹽、淡淡煙燻與乾果",
+      "palate": "黑胡椒在舌尖爆發，接著是麥芽甜與煙燻",
+      "finish": "長而溫暖，帶胡椒感"
+    },
+    "serving": {
+      "glass": "聞香杯（Glencairn）或洛克杯",
+      "temperature": "室溫 18–20°C",
+      "water": "可加約 4:1 的水",
+      "styles": ["純飲", "加水", "Highball"],
+      "tip": "做 Highball 時撒一點黑胡椒，是酒廠推薦的喝法。"
+    },
+    "prices": [
+      { "channel": "家樂福", "price": 1590, "date": "2026-12" },
+      { "channel": "好市多", "price": 1499, "date": "2026-12" },
+      { "channel": "橡木桶洋酒", "price": 1650, "date": "2026-12" }
+    ],
+    "reviews": [
+      { "user": "海邊的酒杯", "rating": 5, "text": "像在海邊吹風，胡椒感很有趣。", "date": "2026-07-04" },
+      { "user": "麥芽小白", "rating": 3, "text": "比拉弗格溫和，但還是有點辣。", "date": "2026-11-12" }
+    ],
+    "color": "#d39a3a",
+    "beginner": false,
+    "featured": true
+  },
+  {
+    "id": 8,
+    "name": "高原騎士 12 年",
+    "nameEn": "Highland Park 12 Year Old Viking Honour",
+    "distillery": "高原騎士酒廠（Highland Park）",
+    "country": "蘇格蘭",
+    "region": "島嶼區",
+    "type": "單一麥芽",
+    "age": 12,
+    "abv": 40,
+    "cask": ["雪莉風味桶"],
+    "ingredients": "部分以奧克尼石楠泥煤燻烤的大麥、水、酵母",
+    "process": "位於奧克尼群島，使用帶有石楠花香的泥煤；以雪莉風味橡木桶熟成。",
+    "quality": "被稱為「全能型」威士忌，甜、煙、花香均衡，適合想從無泥煤過渡到泥煤的人。",
+    "peat": 2,
+    "body": 3,
+    "flavors": ["蜂蜜", "煙燻", "花香", "雪莉"],
+    "notes": {
+      "nose": "石楠花蜜、柔和煙燻",
+      "palate": "蜂蜜甜、乾果與輕煙燻",
+      "finish": "中長，溫和的煙與甜"
+    },
+    "serving": {
+      "glass": "聞香杯（Glencairn）",
+      "temperature": "室溫 18–20°C",
+      "water": "可加約 5:1 的水",
+      "styles": ["純飲", "加水", "加冰"],
+      "tip": "想試泥煤但怕太重，可以從這支開始。"
+    },
+    "prices": [
+      { "channel": "家樂福", "price": 1290, "date": "2026-12" },
+      { "channel": "橡木桶洋酒", "price": 1350, "date": "2026-12" }
+    ],
+    "reviews": [
+      { "user": "下班一杯", "rating": 4, "text": "蜂蜜和一點點煙，很平衡。", "date": "2026-06-15" },
+      { "user": "雪莉桶愛好者", "rating": 4, "text": "泥煤入門的好選擇。", "date": "2026-10-07" }
+    ],
+    "color": "#d08f35",
+    "beginner": true,
+    "featured": false
+  },
+  {
+    "id": 9,
+    "name": "格蘭傑經典 10 年",
+    "nameEn": "Glenmorangie The Original 10",
+    "distillery": "格蘭傑酒廠（Glenmorangie）",
+    "country": "蘇格蘭",
+    "region": "高地",
+    "type": "單一麥芽",
+    "age": 10,
+    "abv": 40,
+    "cask": ["美國波本桶"],
+    "ingredients": "發芽大麥、泰洛許泉（Tarlogie Springs）硬水、酵母",
+    "process": "擁有蘇格蘭最高的蒸餾器之一（約 5 公尺多），只讓最輕盈的蒸氣通過，酒質特別細緻。",
+    "quality": "以高蒸餾器與優質波本桶著稱，口感柔和、花果香明亮。",
+    "peat": 0,
+    "body": 2,
+    "flavors": ["柑橘", "花香", "香草", "果香"],
+    "notes": {
+      "nose": "柑橘、桃子與香草",
+      "palate": "柔和甜美，柳橙與花香",
+      "finish": "中短，乾淨清爽"
+    },
+    "serving": {
+      "glass": "鬱金香杯",
+      "temperature": "室溫 18–20°C，夏天可加冰",
+      "water": "可加約 5:1 的水",
+      "styles": ["純飲", "加冰", "Highball"],
+      "tip": "加一顆大冰塊，香草和柑橘會更柔順。"
+    },
+    "prices": [
+      { "channel": "全聯", "price": 1190, "date": "2026-12" },
+      { "channel": "家樂福", "price": 1250, "date": "2026-12" },
+      { "channel": "好市多", "price": 1129, "date": "2026-12" }
+    ],
+    "reviews": [
+      { "user": "Highball 控", "rating": 4, "text": "柑橘味很乾淨，調酒也好用。", "date": "2026-08-22" },
+      { "user": "麥芽小白", "rating": 5, "text": "目前最喜歡的一支，很順口。", "date": "2026-11-05" }
+    ],
+    "color": "#ecca6a",
+    "beginner": true,
+    "featured": false
+  },
+  {
+    "id": 10,
+    "name": "大摩 12 年",
+    "nameEn": "The Dalmore 12 Years Old",
+    "distillery": "大摩酒廠（The Dalmore）",
+    "country": "蘇格蘭",
+    "region": "高地",
+    "type": "單一麥芽",
+    "age": 12,
+    "abv": 40,
+    "cask": ["美國白橡木波本桶", "歐洛羅索雪莉桶"],
+    "ingredients": "發芽大麥、水、酵母",
+    "process": "先在波本桶熟成，再移入歐洛羅索（Oloroso）雪莉桶繼續熟成，酒標以雄鹿頭聞名。",
+    "quality": "雪莉桶與柑橘調性著名，口感濃郁、帶巧克力與橘皮風味。",
+    "peat": 0,
+    "body": 4,
+    "flavors": ["雪莉", "柑橘", "巧克力", "乾果"],
+    "notes": {
+      "nose": "橘子果醬、巧克力、香料",
+      "palate": "濃郁甜美，雪莉、橘皮與咖啡",
+      "finish": "中長，黑巧克力"
+    },
+    "serving": {
+      "glass": "聞香杯（Glencairn）",
+      "temperature": "室溫 18–20°C",
+      "water": "建議純飲或加 2–3 滴水",
+      "styles": ["純飲", "加水"],
+      "tip": "搭配黑巧克力一起吃，橘子香會更突出。"
+    },
+    "prices": [
+      { "channel": "家樂福", "price": 1880, "date": "2026-12" },
+      { "channel": "橡木桶洋酒", "price": 1950, "date": "2026-12" }
+    ],
+    "reviews": [
+      { "user": "雪莉桶愛好者", "rating": 5, "text": "橘子巧克力的感覺，甜點酒首選。", "date": "2026-09-01" }
+    ],
+    "color": "#b86a2a",
+    "beginner": false,
+    "featured": false
+  },
+  {
+    "id": 11,
+    "name": "歐本 14 年",
+    "nameEn": "Oban 14 Year Old",
+    "distillery": "歐本酒廠（Oban）",
+    "country": "蘇格蘭",
+    "region": "高地",
+    "type": "單一麥芽",
+    "age": 14,
+    "abv": 43,
+    "cask": ["橡木桶"],
+    "ingredients": "輕度泥煤大麥、水、酵母",
+    "process": "位於西高地海港小鎮，是蘇格蘭規模最小的酒廠之一，只有兩座蒸餾器。",
+    "quality": "介於高地與島嶼風格之間，有果香也有一點海風與煙燻。",
+    "peat": 1,
+    "body": 3,
+    "flavors": ["果香", "海鹽", "蜂蜜", "煙燻"],
+    "notes": {
+      "nose": "柑橘、海風、淡淡煙",
+      "palate": "蜂蜜、乾果、海鹽與些微泥煤",
+      "finish": "中長，煙燻與麥芽甜"
+    },
+    "serving": {
+      "glass": "聞香杯（Glencairn）",
+      "temperature": "室溫 18–20°C",
+      "water": "可加約 5:1 的水",
+      "styles": ["純飲", "加水"],
+      "tip": "適合搭配海鮮料理。"
+    },
+    "prices": [
+      { "channel": "家樂福", "price": 2290, "date": "2026-12" },
+      { "channel": "橡木桶洋酒", "price": 2350, "date": "2026-12" }
+    ],
+    "reviews": [
+      { "user": "海邊的酒杯", "rating": 4, "text": "溫和的海風感，很耐喝。", "date": "2026-10-15" },
+      { "user": "老酒鬼阿德", "rating": 4, "text": "被低估的好酒。", "date": "2026-12-01" }
+    ],
+    "color": "#d7a548",
+    "beginner": false,
+    "featured": false
+  },
+  {
+    "id": 12,
+    "name": "歐肯特軒 12 年",
+    "nameEn": "Auchentoshan 12 Year Old",
+    "distillery": "歐肯特軒酒廠（Auchentoshan）",
+    "country": "蘇格蘭",
+    "region": "低地",
+    "type": "單一麥芽",
+    "age": 12,
+    "abv": 40,
+    "cask": ["美國波本桶", "雪莉桶"],
+    "ingredients": "無泥煤發芽大麥、水、酵母",
+    "process": "少見的「三次蒸餾」，酒質更輕盈、更純淨。",
+    "quality": "低地區代表酒廠，以三次蒸餾帶來的柔順口感聞名。",
+    "peat": 0,
+    "body": 1,
+    "flavors": ["柑橘", "香草", "麥芽", "果香"],
+    "notes": {
+      "nose": "烤杏仁、柑橘、奶油糖",
+      "palate": "輕盈滑順，香草與麥芽甜",
+      "finish": "短，乾淨"
+    },
+    "serving": {
+      "glass": "鬱金香杯或洛克杯",
+      "temperature": "室溫，或加冰 10°C 左右",
+      "water": "可直接純飲或加冰",
+      "styles": ["純飲", "加冰", "Highball"],
+      "tip": "酒體很輕，做 Highball 時比例可以抓 1:2.5。"
+    },
+    "prices": [
+      { "channel": "家樂福", "price": 1190, "date": "2026-12" },
+      { "channel": "橡木桶洋酒", "price": 1250, "date": "2026-12" }
+    ],
+    "reviews": [
+      { "user": "麥芽小白", "rating": 4, "text": "超順口，一點都不嗆。", "date": "2026-08-12" },
+      { "user": "泥煤怪獸", "rating": 2, "text": "太淡了，不是我的菜。", "date": "2026-09-18" }
+    ],
+    "color": "#efd27a",
+    "beginner": true,
+    "featured": false
+  },
+  {
+    "id": 13,
+    "name": "雲頂 10 年",
+    "nameEn": "Springbank 10 Year Old",
+    "distillery": "雲頂酒廠（Springbank）",
+    "country": "蘇格蘭",
+    "region": "坎貝爾鎮",
+    "type": "單一麥芽",
+    "age": 10,
+    "abv": 46,
+    "cask": ["波本桶", "雪莉桶"],
+    "ingredients": "自家地板發麥的大麥、水、酵母",
+    "process": "從發麥、蒸餾到裝瓶都在酒廠內完成；採用 2.5 次蒸餾，不經冷凝過濾、不添加焦糖色。",
+    "quality": "家族經營、全程自製，產量少、愛好者眾多，常一瓶難求。",
+    "peat": 2,
+    "body": 3,
+    "flavors": ["海鹽", "果香", "煙燻", "麥芽"],
+    "notes": {
+      "nose": "海鹽、洋梨、淡淡煙燻與機油感",
+      "palate": "油潤，麥芽甜、香草與海風",
+      "finish": "長，鹹甜交錯"
+    },
+    "serving": {
+      "glass": "聞香杯（Glencairn）",
+      "temperature": "室溫 18–20°C",
+      "water": "46% 可加約 4:1 的水",
+      "styles": ["純飲", "加水"],
+      "tip": "開瓶後放幾週，風味會更融合。"
+    },
+    "prices": [
+      { "channel": "橡木桶洋酒", "price": 2680, "date": "2026-12" },
+      { "channel": "精品酒專（平均）", "price": 2900, "date": "2026-12" }
+    ],
+    "reviews": [
+      { "user": "老酒鬼阿德", "rating": 5, "text": "層次超多，每一口都不一樣。", "date": "2026-07-27" },
+      { "user": "海邊的酒杯", "rating": 4, "text": "鹹鹹的很有個性。", "date": "2026-11-09" }
+    ],
+    "color": "#dcae52",
+    "beginner": false,
+    "featured": false
+  },
+  {
+    "id": 14,
+    "name": "約翰走路黑牌 12 年",
+    "nameEn": "Johnnie Walker Black Label 12 Year Old",
+    "distillery": "約翰走路（Johnnie Walker）",
+    "country": "蘇格蘭",
+    "region": "多產區調和",
+    "type": "調和威士忌",
+    "age": 12,
+    "abv": 40,
+    "cask": ["美國橡木桶", "歐洲橡木桶"],
+    "ingredients": "麥芽威士忌、穀物威士忌",
+    "process": "調和蘇格蘭各產區多款酒齡至少 12 年的麥芽與穀物威士忌，帶有島嶼區的煙燻。",
+    "quality": "全球最知名的調和威士忌之一，風味均衡，常被調酒師當作基準酒。",
+    "peat": 2,
+    "body": 3,
+    "flavors": ["煙燻", "乾果", "香草", "辛香"],
+    "notes": {
+      "nose": "葡萄乾、香草與淡淡煙燻",
+      "palate": "圓潤，太妃糖、乾果與柔和煙燻",
+      "finish": "中長，溫和煙燻"
+    },
+    "serving": {
+      "glass": "洛克杯（古典杯）",
+      "temperature": "加冰約 8–10°C",
+      "water": "加冰或 1:1 兌水（日式水割）都適合",
+      "styles": ["加冰", "加水", "Highball"],
+      "tip": "Highball 比例 1:3，加一片檸檬。"
+    },
+    "prices": [
+      { "channel": "全聯", "price": 899, "date": "2026-12" },
+      { "channel": "家樂福", "price": 920, "date": "2026-12" },
+      { "channel": "好市多", "price": 829, "date": "2026-12" }
+    ],
+    "reviews": [
+      { "user": "下班一杯", "rating": 4, "text": "便宜好喝的 Highball 基酒。", "date": "2026-06-02" },
+      { "user": "Highball 控", "rating": 4, "text": "煙燻感剛好，調什麼都行。", "date": "2026-09-09" }
+    ],
+    "color": "#c98a33",
+    "beginner": true,
+    "featured": false
+  },
+  {
+    "id": 15,
+    "name": "山崎 12 年",
+    "nameEn": "Yamazaki 12 Years Old",
+    "distillery": "三得利山崎蒸餾所（Suntory Yamazaki）",
+    "country": "日本",
+    "region": "日本",
+    "type": "單一麥芽",
+    "age": 12,
+    "abv": 43,
+    "cask": ["美國白橡木桶", "雪莉桶", "水楢木桶（Mizunara）"],
+    "ingredients": "發芽大麥、天王山麓泉水、酵母",
+    "process": "日本第一座麥芽威士忌蒸餾所，使用多種形狀的蒸餾器，並以日本特有的水楢木桶熟成部分原酒。",
+    "quality": "日本威士忌代表作，水楢木帶來的伽羅、檀香風味獨樹一格，市場上常供不應求。",
+    "peat": 0,
+    "body": 3,
+    "flavors": ["果香", "蜂蜜", "木質", "辛香"],
+    "notes": {
+      "nose": "桃子、鳳梨、蜂蜜與檀香",
+      "palate": "細緻甜美，椰子、水果與東方木質香",
+      "finish": "長，帶肉桂與水楢木香"
+    },
+    "serving": {
+      "glass": "聞香杯（Glencairn）",
+      "temperature": "室溫 18–20°C",
+      "water": "純飲，或依日式「水割」1:2 兌冰水",
+      "styles": ["純飲", "加水", "加冰"],
+      "tip": "試試日式水割：杯中放冰、倒酒、攪拌 13 圈半再加水。"
+    },
+    "prices": [
+      { "channel": "家樂福", "price": 6500, "date": "2026-12" },
+      { "channel": "精品酒專（平均）", "price": 6900, "date": "2026-12" },
+      { "channel": "機場免稅店", "price": 5800, "date": "2026-12" }
+    ],
+    "reviews": [
+      { "user": "日威迷", "rating": 5, "text": "水楢木的香氣真的很特別，難怪難買。", "date": "2026-05-30" },
+      { "user": "小資品飲", "rating": 3, "text": "好喝但溢價太多。", "date": "2026-10-21" }
+    ],
+    "color": "#d99a3c",
+    "beginner": false,
+    "featured": true
+  },
+  {
+    "id": 16,
+    "name": "響 Japanese Harmony",
+    "nameEn": "Hibiki Japanese Harmony",
+    "distillery": "三得利（Suntory）",
+    "country": "日本",
+    "region": "日本",
+    "type": "調和威士忌",
+    "age": null,
+    "abv": 43,
+    "cask": ["美國白橡木桶", "雪莉桶", "水楢木桶（Mizunara）"],
+    "ingredients": "麥芽威士忌、穀物威士忌",
+    "process": "調和山崎、白州的麥芽原酒與知多的穀物原酒，瓶身 24 面切割象徵 24 節氣。",
+    "quality": "日式調和的代表，柔和、細膩、和諧，瓶身設計也很受收藏者喜愛。",
+    "peat": 0,
+    "body": 2,
+    "flavors": ["花香", "蜂蜜", "柑橘", "木質"],
+    "notes": {
+      "nose": "玫瑰、荔枝、迷迭香",
+      "palate": "蜂蜜甜、柳橙皮與白巧克力",
+      "finish": "中短，細緻的水楢木香"
+    },
+    "serving": {
+      "glass": "鬱金香杯或洛克杯",
+      "temperature": "室溫，或加大冰塊",
+      "water": "推薦日式水割 1:2",
+      "styles": ["純飲", "加冰", "加水", "Highball"],
+      "tip": "很適合搭配日式料理。"
+    },
+    "prices": [
+      { "channel": "家樂福", "price": 3490, "date": "2026-12" },
+      { "channel": "精品酒專（平均）", "price": 3600, "date": "2026-12" },
+      { "channel": "機場免稅店", "price": 3200, "date": "2026-12" }
+    ],
+    "reviews": [
+      { "user": "日威迷", "rating": 4, "text": "很優雅的花香，送禮很體面。", "date": "2026-08-18" },
+      { "user": "麥芽小白", "rating": 4, "text": "非常柔順，家人也喜歡。", "date": "2026-11-25" }
+    ],
+    "color": "#e3ad4c",
+    "beginner": true,
+    "featured": true
+  },
+  {
+    "id": 17,
+    "name": "Nikka From the Barrel",
+    "nameEn": "Nikka Whisky From the Barrel",
+    "distillery": "Nikka（余市／宮城峽）",
+    "country": "日本",
+    "region": "日本",
+    "type": "調和威士忌",
+    "age": null,
+    "abv": 51.4,
+    "cask": ["多種橡木桶"],
+    "ingredients": "麥芽威士忌、穀物威士忌",
+    "process": "調和後再回到橡木桶中「再融合」（marrying），以 51.4% 高酒精度裝瓶。",
+    "quality": "小方瓶、高酒精度、價格合理，濃郁度遠超過外表，被稱為「小瓶怪物」。",
+    "peat": 1,
+    "body": 5,
+    "flavors": ["辛香", "乾果", "香草", "木質"],
+    "notes": {
+      "nose": "香草、焦糖、辛香料與乾果",
+      "palate": "濃厚有力，太妃糖、橡木、胡椒",
+      "finish": "長，溫暖辛香"
+    },
+    "serving": {
+      "glass": "聞香杯（Glencairn）",
+      "temperature": "室溫 18–20°C",
+      "water": "酒精度高，建議 2:1 或加大冰塊",
+      "styles": ["加水", "加冰", "純飲"],
+      "tip": "先加一點水，濃郁的甜香料會慢慢打開。"
+    },
+    "prices": [
+      { "channel": "家樂福", "price": 1690, "date": "2026-12" },
+      { "channel": "精品酒專（平均）", "price": 1800, "date": "2026-12" }
+    ],
+    "reviews": [
+      { "user": "老酒鬼阿德", "rating": 5, "text": "小瓶大能量，CP 值很高。", "date": "2026-07-11" },
+      { "user": "下班一杯", "rating": 3, "text": "純飲太烈了，加冰才剛好。", "date": "2026-10-30" }
+    ],
+    "color": "#b8692b",
+    "beginner": false,
+    "featured": false
+  },
+  {
+    "id": 18,
+    "name": "噶瑪蘭經典",
+    "nameEn": "Kavalan Classic Single Malt",
+    "distillery": "噶瑪蘭酒廠（金車）",
+    "country": "台灣",
+    "region": "台灣",
+    "type": "單一麥芽",
+    "age": null,
+    "abv": 40,
+    "cask": ["多種橡木桶"],
+    "ingredients": "發芽大麥、雪山山脈融雪水與地下水、酵母",
+    "process": "位於宜蘭員山，亞熱帶氣候讓熟成速度比蘇格蘭快很多，短時間就能有豐富的桶味。",
+    "quality": "台灣威士忌代表，多次在國際競賽獲獎，熱帶水果風味非常鮮明。",
+    "peat": 0,
+    "body": 2,
+    "flavors": ["熱帶水果", "蜂蜜", "香草", "花香"],
+    "notes": {
+      "nose": "芒果、鳳梨、香草",
+      "palate": "甜美滑順，熱帶水果與蜂蜜",
+      "finish": "中短，香草與椰子"
+    },
+    "serving": {
+      "glass": "鬱金香杯",
+      "temperature": "室溫，或加冰",
+      "water": "可加約 5:1 的水",
+      "styles": ["純飲", "加冰", "Highball"],
+      "tip": "做 Highball 再加一片鳳梨，很有台灣味。"
+    },
+    "prices": [
+      { "channel": "全聯", "price": 1580, "date": "2026-12" },
+      { "channel": "家樂福", "price": 1620, "date": "2026-12" },
+      { "channel": "噶瑪蘭官方門市", "price": 1650, "date": "2026-12" }
+    ],
+    "reviews": [
+      { "user": "下班一杯", "rating": 4, "text": "芒果鳳梨味很明顯，支持國產！", "date": "2026-09-23" },
+      { "user": "麥芽小白", "rating": 5, "text": "甜甜的好好喝，入門推薦。", "date": "2026-12-05" }
+    ],
+    "color": "#e8b850",
+    "beginner": true,
+    "featured": true
+  },
+  {
+    "id": 19,
+    "name": "美格波本",
+    "nameEn": "Maker's Mark",
+    "distillery": "美格酒廠（Maker's Mark）",
+    "country": "美國",
+    "region": "美國肯塔基",
+    "type": "波本威士忌",
+    "age": null,
+    "abv": 45,
+    "cask": ["全新燒烤美國白橡木桶"],
+    "ingredients": "玉米、紅冬小麥、發芽大麥",
+    "process": "以紅冬小麥取代常見的黑麥，口感更柔和；依法使用全新燒烤橡木桶熟成，瓶口以手工蘸上紅蠟封。",
+    "quality": "小麥波本代表，甜美圓潤不辛辣，紅蠟封瓶是招牌。",
+    "peat": 0,
+    "body": 3,
+    "flavors": ["香草", "焦糖", "木質", "蜂蜜"],
+    "notes": {
+      "nose": "焦糖、香草、烤麵包",
+      "palate": "甜美柔順，焦糖與小麥甜",
+      "finish": "中等，溫和橡木"
+    },
+    "serving": {
+      "glass": "洛克杯（古典杯）",
+      "temperature": "加冰 8–10°C",
+      "water": "加一顆大冰塊即可，或 1:1 兌水",
+      "styles": ["加冰", "Highball", "純飲"],
+      "tip": "很適合調古典雞尾酒（Old Fashioned）。"
+    },
+    "prices": [
+      { "channel": "全聯", "price": 990, "date": "2026-12" },
+      { "channel": "家樂福", "price": 1020, "date": "2026-12" },
+      { "channel": "好市多", "price": 939, "date": "2026-12" }
+    ],
+    "reviews": [
+      { "user": "Highball 控", "rating": 4, "text": "焦糖甜很討喜，調酒好用。", "date": "2026-07-29" },
+      { "user": "麥芽小白", "rating": 4, "text": "跟蘇格蘭完全不同，甜甜的。", "date": "2026-10-09" }
+    ],
+    "color": "#c7782b",
+    "beginner": true,
+    "featured": false
+  },
+  {
+    "id": 20,
+    "name": "水牛足跡波本",
+    "nameEn": "Buffalo Trace Kentucky Straight Bourbon",
+    "distillery": "水牛足跡酒廠（Buffalo Trace）",
+    "country": "美國",
+    "region": "美國肯塔基",
+    "type": "波本威士忌",
+    "age": null,
+    "abv": 45,
+    "cask": ["全新燒烤美國白橡木桶"],
+    "ingredients": "玉米、黑麥、發芽大麥",
+    "process": "肯塔基純波本，以玉米為主、加入黑麥帶出辛香；在全新燒烤橡木桶熟成。",
+    "quality": "歷史悠久的肯塔基酒廠，平價卻有高水準，常被推薦為波本入門款。",
+    "peat": 0,
+    "body": 3,
+    "flavors": ["香草", "焦糖", "辛香", "木質"],
+    "notes": {
+      "nose": "香草、焦糖、薄荷",
+      "palate": "紅糖、太妃糖與黑麥辛香",
+      "finish": "中長，乾橡木與香料"
+    },
+    "serving": {
+      "glass": "洛克杯（古典杯）",
+      "temperature": "加冰 8–10°C",
+      "water": "加大冰塊，或 1:1 兌水",
+      "styles": ["加冰", "純飲", "Highball"],
+      "tip": "Highball 加柳橙片，甜感和香料更搭。"
+    },
+    "prices": [
+      { "channel": "家樂福", "price": 1090, "date": "2026-12" },
+      { "channel": "橡木桶洋酒", "price": 1150, "date": "2026-12" }
+    ],
+    "reviews": [
+      { "user": "老酒鬼阿德", "rating": 4, "text": "平價波本的標竿。", "date": "2026-08-03" },
+      { "user": "Highball 控", "rating": 4, "text": "辛香比美格明顯。", "date": "2026-11-17" }
+    ],
+    "color": "#c06f28",
+    "beginner": true,
+    "featured": false
+  }
+]
