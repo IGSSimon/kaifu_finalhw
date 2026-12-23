@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-bs-theme="dark">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="description" content="琥珀筆記：威士忌新手的品飲筆記工具，拍照記錄、看懂酒款、學會怎麼喝，並依你的口味推薦下一瓶。" />
+		<title>琥珀筆記 Amber Notes｜威士忌品飲筆記</title>
+		<link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+
+		<!-- 字型 -->
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600&display=swap"
+			rel="stylesheet"
+		/>
+		<!-- Bootstrap 5 與 Bootstrap Icons -->
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+		<!-- Swiper（加分項：精選輪播） -->
+		<link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet" />
+		<!-- 自訂樣式 -->
+		<link href="./css/style.css" rel="stylesheet" />
+	</head>
+	<body>
+		<a class="skip-link" href="#explore">跳到酒庫</a>
+
+		<!-- ========== 導覽列 ========== -->
+		<nav class="navbar navbar-expand-lg fixed-top site-nav" aria-label="主要導覽">
+			<div class="container">
+				<a class="navbar-brand brand" href="#home">
+					<img src="./images/favicon.svg" alt="" width="28" height="28" />
+					<span>琥珀筆記</span>
+				</a>
+				<button
+					class="navbar-toggler"
+					type="button"
+					data-bs-toggle="collapse"
+					data-bs-target="#mainNav"
+					aria-controls="mainNav"
+					aria-expanded="false"
+					aria-label="切換選單"
+				>
+					<span class="navbar-toggler-icon"></span>
+				</button>
+				<div class="collapse navbar-collapse" id="mainNav">
+					<ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+						<li class="nav-item"><a class="nav-link" href="#explore">酒庫</a></li>
+						<li class="nav-item"><a class="nav-link" href="#tasting">拍照品飲</a></li>
+						<li class="nav-item">
+							<a class="nav-link" href="#favorites">收藏 <span class="badge rounded-pill badge-count" id="favCount">0</span></a>
+						</li>
+						<li class="nav-item"><a class="nav-link" href="#recommend">為你推薦</a></li>
+						<li class="nav-item ms-lg-2">
+							<button class="btn btn-outline-amber btn-sm" type="button" data-bs-toggle="offcanvas" data-bs-target="#glossary">
+								<i class="bi bi-book" aria-hidden="true"></i> 名詞小辭典
+							</button>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+
+		<main>
+			<!-- ========== Hero ========== -->
+			<header id="home" class="hero">
+				<div class="container">
+					<div class="row align-items-center g-4">
+						<div class="col-lg-6 hero-copy">
+							<h1 class="display-title">喝過的每一杯，都記得</h1>
+							<p class="lead hero-lead">拍下酒瓶、看懂這支酒、學會怎麼喝，再推薦你下一瓶。</p>
+							<div class="d-flex flex-wrap gap-2">
+								<a href="#tasting" class="btn btn-amber btn-lg"><i class="bi bi-camera" aria-hidden="true"></i> 拍照品飲</a>
+								<a href="#explore" class="btn btn-ghost btn-lg">探索酒庫</a>
+							</div>
+						</div>
+						<div class="col-lg-6">
+							<div class="featured-head d-flex justify-content-between align-items-end mb-2">
+								<h2 class="h6 mb-0 text-soft">本月精選</h2>
+							</div>
+							<div class="swiper featured-swiper" aria-label="本月精選酒款">
+								<div class="swiper-wrapper" id="featuredList">
+									<!-- 由 ui.js renderFeatured() 產生 -->
+								</div>
+								<div class="swiper-pagination"></div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</header>
+
+			<!-- ========== 酒庫 ========== -->
+			<section id="explore" class="section">
+				<div class="container">
+					<div class="section-head">
+						<h2 class="section-title">酒庫</h2>
+						<p class="text-soft mb-0">20 支常見威士忌，從入門到泥煤怪獸。</p>
+					</div>
+
+					<form id="filterForm" class="filter-bar row g-2 align-items-end" role="search">
+						<div class="col-12 col-lg-4">
+							<label for="searchInput" class="form-label">搜尋</label>
+							<div class="input-group">
+								<span class="input-group-text"><i class="bi bi-search" aria-hidden="true"></i></span>
+								<input type="search" id="searchInput" class="form-control" placeholder="酒名、酒廠、風味，例如：煙燻" autocomplete="off" />
+							</div>
+						</div>
+						<div class="col-6 col-md-3 col-lg-2">
+							<label for="typeFilter" class="form-label">類型</label>
+							<select id="typeFilter" class="form-select"><option value="">全部類型</option></select>
+						</div>
+						<div class="col-6 col-md-3 col-lg-2">
+							<label for="regionFilter" class="form-label">產區</label>
+							<select id="regionFilter" class="form-select"><option value="">全部產區</option></select>
+						</div>
+						<div class="col-6 col-md-3 col-lg-2">
+							<label for="flavorFilter" class="form-label">風味</label>
+							<select id="flavorFilter" class="form-select"><option value="">全部風味</option></select>
+						</div>
+						<div class="col-6 col-md-3 col-lg-2">
+							<label for="peatFilter" class="form-label">泥煤程度</label>
+							<select id="peatFilter" class="form-select">
+								<option value="">不限</option>
+								<option value="none">無泥煤（0）</option>
+								<option value="light">輕度（1 至 2）</option>
+								<option value="heavy">重度（3 至 5）</option>
+							</select>
+						</div>
+					</form>
+
+					<div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mt-3 mb-3">
+						<p class="mb-0 text-soft" id="resultCount" aria-live="polite"></p>
+						<div class="d-flex align-items-center gap-2">
+							<label for="sortSelect" class="form-label mb-0 text-nowrap">排序</label>
+							<select id="sortSelect" class="form-select form-select-sm">
+								<option value="default">預設</option>
+								<option value="rating">評分高到低</option>
+								<option value="priceAsc">價格低到高</option>
+								<option value="priceDesc">價格高到低</option>
+								<option value="peat">泥煤重到輕</option>
+							</select>
+							<button type="button" class="btn btn-sm btn-ghost text-nowrap" id="clearFilters">清除條件</button>
+						</div>
+					</div>
+
+					<!-- 狀態提示：載入中／查無資料／連線失敗 -->
+					<div id="exploreStatus" aria-live="polite"></div>
+					<div id="whiskyList" class="row g-3 g-lg-4"></div>
+				</div>
+			</section>
+
+			<!-- ========== 拍照品飲 ========== -->
+			<section id="tasting" class="section section-alt">
+				<div class="container">
+					<div class="section-head">
+						<h2 class="section-title">拍照品飲</h2>
+						<p class="text-soft mb-0">拍下手上的這瓶，從酒庫找出它，留下分數和心得。</p>
+					</div>
+
+					<form id="tastingForm" class="row g-4" novalidate>
+						<!-- 1. 照片 -->
+						<div class="col-lg-5">
+							<div class="panel h-100">
+								<h3 class="step-title"><span class="step-no">1</span>拍照或上傳</h3>
+								<div class="photo-drop" id="photoPreview">
+									<i class="bi bi-image" aria-hidden="true"></i>
+									<p class="mb-0">還沒有照片（可略過）</p>
+								</div>
+								<div class="d-flex flex-wrap gap-2 mt-3">
+									<label class="btn btn-amber flex-fill mb-0" for="cameraInput">
+										<i class="bi bi-camera" aria-hidden="true"></i> 開啟相機
+									</label>
+									<input type="file" id="cameraInput" accept="image/*" capture="environment" class="visually-hidden" />
+									<label class="btn btn-ghost flex-fill mb-0" for="uploadInput">
+										<i class="bi bi-upload" aria-hidden="true"></i> 從相簿上傳
+									</label>
+									<input type="file" id="uploadInput" accept="image/*" class="visually-hidden" />
+									<button type="button" class="btn btn-link link-soft" id="removePhoto" hidden>移除照片</button>
+								</div>
+								<p class="small text-soft mt-2 mb-0">照片會壓縮成小縮圖，只存在你這台裝置的瀏覽器。</p>
+							</div>
+						</div>
+
+						<!-- 2. 選酒＋評分 -->
+						<div class="col-lg-7">
+							<div class="panel h-100">
+								<h3 class="step-title"><span class="step-no">2</span>這是哪一瓶？</h3>
+								<input type="search" id="pickSearch" class="form-control mb-2" placeholder="輸入酒名或酒廠搜尋" autocomplete="off" aria-label="搜尋要記錄的酒款" />
+								<div id="pickList" class="pick-list" role="radiogroup" aria-label="選擇酒款"></div>
+								<div class="invalid-msg" id="pickError" hidden>請先選擇一支酒</div>
+
+								<h3 class="step-title mt-4"><span class="step-no">3</span>評分與心得</h3>
+								<div class="row g-2 align-items-end">
+									<div class="col-sm-5">
+										<span class="form-label d-block">分數</span>
+										<div class="star-input" id="tastingStars" role="radiogroup" aria-label="品飲分數"></div>
+										<div class="invalid-msg" id="ratingError" hidden>請點選星星給這支酒一個分數</div>
+									</div>
+									<div class="col-sm-7">
+										<label for="tastingDate" class="form-label">品飲日期</label>
+										<input type="date" id="tastingDate" class="form-control" />
+									</div>
+									<div class="col-12">
+										<label for="tastingNote" class="form-label">心得</label>
+										<textarea id="tastingNote" class="form-control" rows="3" maxlength="300" placeholder="香氣、口感、搭配了什麼、和誰一起喝……"></textarea>
+									</div>
+								</div>
+								<div class="d-flex gap-2 mt-3">
+									<button type="submit" class="btn btn-amber" id="tastingSubmit"><i class="bi bi-journal-plus" aria-hidden="true"></i> 儲存紀錄</button>
+									<button type="button" class="btn btn-ghost" id="tastingCancel" hidden>取消編輯</button>
+								</div>
+							</div>
+						</div>
+					</form>
+
+					<h3 class="h5 mt-5 mb-3">我的品飲紀錄</h3>
+					<div id="tastingList" class="row g-3"></div>
+				</div>
+			</section>
+
+			<!-- ========== 收藏 ========== -->
+			<section id="favorites" class="section">
+				<div class="container">
+					<div class="section-head">
+						<h2 class="section-title">我的收藏</h2>
+						<p class="text-soft mb-0">想買、喜歡、想再喝一次的，都先收進來。</p>
+					</div>
+					<div id="favoriteList" class="row g-3 g-lg-4"></div>
+				</div>
+			</section>
+
+			<!-- ========== 推薦 ========== -->
+			<section id="recommend" class="section section-alt">
+				<div class="container">
+					<div class="section-head">
+						<h2 class="section-title">為你推薦</h2>
+						<p class="text-soft mb-0">依你的收藏、評論和品飲紀錄計算口味輪廓。</p>
+					</div>
+					<div class="row g-4">
+						<div class="col-lg-4">
+							<div class="panel" id="profilePanel"></div>
+						</div>
+						<div class="col-lg-8">
+							<div id="recommendList" class="row g-3"></div>
+						</div>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<!-- ========== 頁尾 ========== -->
+		<footer class="site-footer">
+			<div class="container">
+				<div class="row g-4">
+					<div class="col-md-6">
+						<p class="brand mb-2"><img src="./images/favicon.svg" alt="" width="24" height="24" /> 琥珀筆記 Amber Notes</p>
+						<p class="small text-soft mb-1">酒款資料為作業用途整理；各通路價格為示意參考價（2026 年 12 月），實際售價以通路公告為準。</p>
+						<p class="small text-soft mb-0">範例評論為示意資料；你的收藏、評論與紀錄只存在這台裝置的瀏覽器。</p>
+					</div>
+					<div class="col-md-6 text-md-end">
+						<p class="warning-line mb-2"><i class="bi bi-exclamation-triangle" aria-hidden="true"></i> 禁止酒駕　飲酒過量，有害健康</p>
+						<p class="small text-soft mb-3">未滿十八歲請勿飲酒</p>
+						<button type="button" class="btn btn-sm btn-ghost" id="resetData"><i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i> 清除我的資料</button>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+		<!-- ========== 酒款詳細 Modal ========== -->
+		<div class="modal fade" id="detailModal" tabindex="-1" aria-labelledby="detailTitle" aria-hidden="true">
+			<div class="modal-dialog modal-xl modal-dialog-scrollable modal-fullscreen-md-down">
+				<div class="modal-content">
+					<div class="modal-header">
+						<h2 class="modal-title h4" id="detailTitle">酒款詳細</h2>
+						<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="關閉"></button>
+					</div>
+					<div class="modal-body" id="detailBody"></div>
+				</div>
+			</div>
+		</div>
+
+		<!-- ========== 名詞小辭典 Offcanvas ========== -->
+		<div class="offcanvas offcanvas-end" tabindex="-1" id="glossary" aria-labelledby="glossaryTitle">
+			<div class="offcanvas-header">
+				<h2 class="offcanvas-title h5" id="glossaryTitle">名詞小辭典</h2>
+				<button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="關閉"></button>
+			</div>
+			<div class="offcanvas-body">
+				<input type="search" id="glossarySearch" class="form-control mb-3" placeholder="搜尋名詞" aria-label="搜尋名詞" />
+				<div id="glossaryList"></div>
+			</div>
+		</div>
+
+		<!-- ========== 年齡確認 Modal ========== -->
+		<div class="modal fade" id="ageModal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="ageTitle" aria-hidden="true">
+			<div class="modal-dialog modal-dialog-centered">
+				<div class="modal-content text-center p-3">
+					<div class="modal-body" id="ageBody">
+						<img src="./images/favicon.svg" alt="" width="56" height="56" class="mb-3" />
+						<h2 class="h4" id="ageTitle">你已年滿 18 歲了嗎？</h2>
+						<p class="text-soft">本網站內容與酒類相關，僅提供已成年者瀏覽。</p>
+						<div class="d-flex justify-content-center gap-2">
+							<button type="button" class="btn btn-amber" id="ageYes">是，我已滿 18 歲</button>
+							<button type="button" class="btn btn-ghost" id="ageNo">未滿 18 歲</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- ========== Toast 操作回饋 ========== -->
+		<div class="toast-container position-fixed bottom-0 end-0 p-3">
+			<div id="appToast" class="toast align-items-center" role="status" aria-live="polite" aria-atomic="true">
+				<div class="d-flex">
+					<div class="toast-body" id="toastBody"></div>
+					<button type="button" class="btn-close me-2 m-auto" data-bs-dismiss="toast" aria-label="關閉"></button>
+				</div>
+			</div>
+		</div>
+
+		<!-- 順序很重要：套件 → api → recommend → photo → ui → main（最後） -->
+		<script src="https://cdn.jsdelivr.net/npm/axios@1.20.0/dist/axios.min.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+		<script src="./js/api.js"></script>
+		<script src="./js/recommend.js"></script>
+		<script src="./js/photo.js"></script>
+		<script src="./js/ui.js"></script>
+		<script src="./js/main.js"></script>
+	</body>
+</html>
