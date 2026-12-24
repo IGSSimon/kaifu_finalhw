@@ -170,7 +170,8 @@
 									<label class="btn btn-amber flex-fill mb-0" for="cameraInput">
 										<i class="bi bi-camera" aria-hidden="true"></i> 開啟相機
 									</label>
-									<input type="file" id="cameraInput" accept="image/*" capture="environment" class="visually-hidden" />
+									<!-- android/allowCamera：Android 14+ 的 Chrome 會忽略 capture 只開相簿，加這個非標準值讓它顯示相機選項 -->
+									<input type="file" id="cameraInput" accept="image/*,android/allowCamera" capture="environment" class="visually-hidden" />
 									<label class="btn btn-ghost flex-fill mb-0" for="uploadInput">
 										<i class="bi bi-upload" aria-hidden="true"></i> 從相簿上傳
 									</label>
