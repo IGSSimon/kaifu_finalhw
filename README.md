@@ -3,6 +3,7 @@
 > 幫威士忌新手拍下這瓶、看懂這瓶、學會怎麼喝，並依口味推薦下一瓶的品飲筆記工具。
 
 - **線上網址**：https://igssimon.github.io/kaifu_finalhw/
+- **使用提醒**：在 LINE 等 App 內建的瀏覽器裡，「開啟相機」可能無法使用，建議改用 Chrome 或 Safari 開啟。從 LINE 分享時可以用 `https://igssimon.github.io/kaifu_finalhw/?openExternalBrowser=1`，點開會直接改用手機預設的瀏覽器。
 
 <!-- 本專案沒有使用任何 API Key，部署在 GitHub Pages，不需要 Vercel -->
 
