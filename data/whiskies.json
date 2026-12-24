@@ -39,52 +39,54 @@
       { "user": "Highball 控", "rating": 4, "text": "加蘇打水超清爽，夏天必備。", "date": "2026-10-03" },
       { "user": "老酒鬼阿德", "rating": 3, "text": "很穩，但喝多了會覺得有點單調。", "date": "2026-11-20" }
     ],
-    "color": "#e0b04f",
     "beginner": true,
-    "featured": true
+    "featured": true,
+    "image": "./images/whiskies/1.jpg",
+    "credit": {"author":"Blueye","license":"CC BY-SA 3.0","source":"https://commons.wikimedia.org/wiki/File:Bottle_of_Glenfiddich_12yo.jpg"}
   },
   {
     "id": 2,
-    "name": "麥卡倫 12 年雪莉桶",
-    "nameEn": "The Macallan 12 Years Old Sherry Oak",
-    "distillery": "麥卡倫酒廠（The Macallan）",
+    "name": "百富 12 年雙桶",
+    "nameEn": "The Balvenie DoubleWood 12 Year Old",
+    "distillery": "百富酒廠（The Balvenie）",
     "country": "蘇格蘭",
     "region": "斯貝賽",
     "type": "單一麥芽",
     "age": 12,
     "abv": 40,
-    "cask": ["西班牙雪莉桶"],
+    "cask": ["美國橡木桶", "歐洲橡木雪莉桶（換桶）"],
     "ingredients": "發芽大麥、水、酵母",
-    "process": "使用體型特別小的銅製蒸餾器，取得濃郁的新酒；全程在經雪莉酒浸潤過的歐洲橡木桶中熟成。",
-    "quality": "以「雪莉桶熟成」聞名，酒液顏色來自橡木桶本身，被視為雪莉桶風格的代表酒廠之一。",
+    "process": "先在美國橡木桶熟成，再換到歐洲橡木雪莉桶繼續熟成幾個月，最後進大桶融合。百富仍保留自家地板發麥、製桶工坊與銅匠。",
+    "quality": "「雙桶」換桶熟成的代表作之一，同時有波本桶的蜂蜜香草和雪莉桶的乾果香，口感柔順，很適合當入門的雪莉風格。",
     "peat": 0,
-    "body": 4,
-    "flavors": ["雪莉", "乾果", "辛香", "巧克力"],
+    "body": 3,
+    "flavors": ["蜂蜜", "香草", "雪莉", "果香"],
     "notes": {
-      "nose": "葡萄乾、無花果、太妃糖與淡淡薑香",
-      "palate": "厚實圓潤，乾果、肉桂、黑巧克力層層展開",
-      "finish": "中長，帶有甜香料與橡木"
+      "nose": "蜂蜜、香草，以及淡淡雪莉與烤蘋果",
+      "palate": "柔順甜美，堅果、肉桂與雪莉的乾果甜",
+      "finish": "中等長度，溫暖、帶甜香料"
     },
     "serving": {
       "glass": "聞香杯（Glencairn）",
       "temperature": "室溫 18–20°C",
-      "water": "建議先純飲，再滴 2–3 滴水讓乾果香打開",
-      "styles": ["純飲", "加水"],
-      "tip": "倒好後靜置 5 分鐘再喝，香氣會更完整。"
+      "water": "純飲就很順；想更柔和可滴幾滴常溫水",
+      "styles": ["純飲", "加水", "加冰"],
+      "tip": "先聞再喝，試著分辨蜂蜜香（波本桶）和葡萄乾香（雪莉桶）各從哪裡來。"
     },
     "prices": [
-      { "channel": "家樂福", "price": 2980, "date": "2026-12" },
-      { "channel": "好市多", "price": 2799, "date": "2026-12" },
-      { "channel": "橡木桶洋酒", "price": 3100, "date": "2026-12" },
-      { "channel": "機場免稅店", "price": 2650, "date": "2026-12" }
+      { "channel": "家樂福", "price": 1950, "date": "2026-12" },
+      { "channel": "好市多", "price": 1799, "date": "2026-12" },
+      { "channel": "橡木桶洋酒", "price": 1990, "date": "2026-12" },
+      { "channel": "機場免稅店", "price": 1750, "date": "2026-12" }
     ],
     "reviews": [
-      { "user": "雪莉桶愛好者", "rating": 5, "text": "乾果和巧克力的感覺很迷人，送禮自喝都好。", "date": "2026-08-30" },
-      { "user": "小資品飲", "rating": 3, "text": "好喝，但這個價位有其他選擇。", "date": "2026-10-11" }
+      { "user": "麥芽小白", "rating": 5, "text": "蜂蜜甜加一點葡萄乾，完全不嗆，第一次喝雪莉風格就選它。", "date": "2026-09-05" },
+      { "user": "小資品飲", "rating": 4, "text": "價格合理、穩定好喝，家裡常備。", "date": "2026-10-11" }
     ],
-    "color": "#b3612a",
     "beginner": true,
-    "featured": true
+    "featured": true,
+    "image": "./images/whiskies/2.jpg",
+    "credit": {"author":"Ras","license":"CC BY-SA 3.0","source":"https://commons.wikimedia.org/wiki/File:Balvenie_DoubleWood_Single_Malt.jpg"}
   },
   {
     "id": 3,
@@ -124,9 +126,10 @@
       { "user": "麥芽小白", "rating": 4, "text": "比想像中清爽很多，有花香，女生朋友也喜歡。", "date": "2026-07-18" },
       { "user": "下班一杯", "rating": 4, "text": "CP 值高，常備酒。", "date": "2026-11-02" }
     ],
-    "color": "#e8c15a",
     "beginner": true,
-    "featured": false
+    "featured": false,
+    "image": "./images/whiskies/3.jpg",
+    "credit": {"author":"ChickenFalls","license":"CC BY-SA 3.0","source":"https://commons.wikimedia.org/wiki/File:The_Glenlivet_-_12_yr_Single_Malt.JPG"}
   },
   {
     "id": 4,
@@ -167,9 +170,10 @@
       { "user": "麥芽小白", "rating": 2, "text": "真的是藥水味……我還沒準備好。", "date": "2026-09-14" },
       { "user": "老酒鬼阿德", "rating": 4, "text": "加點水後甜味出來，平衡很多。", "date": "2026-10-28" }
     ],
-    "color": "#d9a441",
     "beginner": false,
-    "featured": true
+    "featured": true,
+    "image": "./images/whiskies/4.jpg",
+    "credit": {"author":"Blueye","license":"CC BY-SA 3.0","source":"https://commons.wikimedia.org/wiki/File:Laphroaig_10YO.JPG"}
   },
   {
     "id": 5,
@@ -209,9 +213,10 @@
       { "user": "泥煤怪獸", "rating": 5, "text": "泥煤酒的天花板之一，煙燻很圓潤不刺。", "date": "2026-05-09" },
       { "user": "雪莉桶愛好者", "rating": 4, "text": "喜歡雪莉甜和煙燻的平衡。", "date": "2026-09-30" }
     ],
-    "color": "#a8541f",
     "beginner": false,
-    "featured": true
+    "featured": true,
+    "image": "./images/whiskies/5.jpg",
+    "credit": {"author":"Céréales Killer","license":"CC BY-SA 3.0","source":"https://commons.wikimedia.org/wiki/File:Lagavulin_Single_Islay_Malt_16.jpg"}
   },
   {
     "id": 6,
@@ -251,9 +256,10 @@
       { "user": "泥煤怪獸", "rating": 5, "text": "泥煤很猛但不髒，尾韻的柑橘很漂亮。", "date": "2026-08-08" },
       { "user": "下班一杯", "rating": 4, "text": "加水後變得很好喝。", "date": "2026-10-19" }
     ],
-    "color": "#e6c770",
     "beginner": false,
-    "featured": false
+    "featured": false,
+    "image": "./images/whiskies/6.jpg",
+    "credit": {"author":"DYVER","license":"CC BY-SA 4.0","source":"https://commons.wikimedia.org/wiki/File:Ardbeg_10_Jahre_Flasche.jpg"}
   },
   {
     "id": 7,
@@ -293,9 +299,10 @@
       { "user": "海邊的酒杯", "rating": 5, "text": "像在海邊吹風，胡椒感很有趣。", "date": "2026-07-04" },
       { "user": "麥芽小白", "rating": 3, "text": "比拉弗格溫和，但還是有點辣。", "date": "2026-11-12" }
     ],
-    "color": "#d39a3a",
     "beginner": false,
-    "featured": true
+    "featured": true,
+    "image": "./images/whiskies/7.jpg",
+    "credit": {"author":"P. Brundel","license":"CC BY-SA 3.0","source":"https://commons.wikimedia.org/wiki/File:Talisker_Single_Malt_Scotch_Whisky_10_years_old.jpg"}
   },
   {
     "id": 8,
@@ -334,9 +341,10 @@
       { "user": "下班一杯", "rating": 4, "text": "蜂蜜和一點點煙，很平衡。", "date": "2026-06-15" },
       { "user": "雪莉桶愛好者", "rating": 4, "text": "泥煤入門的好選擇。", "date": "2026-10-07" }
     ],
-    "color": "#d08f35",
     "beginner": true,
-    "featured": false
+    "featured": false,
+    "image": "./images/whiskies/8.jpg",
+    "credit": {"author":"Felix Stember","license":"CC BY-SA 3.0","source":"https://commons.wikimedia.org/wiki/File:Bottle_of_Highland_Park_Single_Malt_12y.JPG"}
   },
   {
     "id": 9,
@@ -376,49 +384,53 @@
       { "user": "Highball 控", "rating": 4, "text": "柑橘味很乾淨，調酒也好用。", "date": "2026-08-22" },
       { "user": "麥芽小白", "rating": 5, "text": "目前最喜歡的一支，很順口。", "date": "2026-11-05" }
     ],
-    "color": "#ecca6a",
     "beginner": true,
-    "featured": false
+    "featured": false,
+    "image": "./images/whiskies/9.jpg",
+    "credit": {"author":"Nebydlogop","license":"CC BY-SA 4.0","source":"https://commons.wikimedia.org/wiki/File:Glenmorangie_10.jpg"}
   },
   {
     "id": 10,
-    "name": "大摩 12 年",
-    "nameEn": "The Dalmore 12 Years Old",
-    "distillery": "大摩酒廠（The Dalmore）",
+    "name": "格蘭花格 15 年",
+    "nameEn": "Glenfarclas 15 Year Old",
+    "distillery": "格蘭花格酒廠（Glenfarclas）",
     "country": "蘇格蘭",
-    "region": "高地",
+    "region": "斯貝賽",
     "type": "單一麥芽",
-    "age": 12,
-    "abv": 40,
-    "cask": ["美國白橡木波本桶", "歐洛羅索雪莉桶"],
+    "age": 15,
+    "abv": 46,
+    "cask": ["歐洛羅索雪莉桶"],
     "ingredients": "發芽大麥、水、酵母",
-    "process": "先在波本桶熟成，再移入歐洛羅索（Oloroso）雪莉桶繼續熟成，酒標以雄鹿頭聞名。",
-    "quality": "雪莉桶與柑橘調性著名，口感濃郁、帶巧克力與橘皮風味。",
+    "process": "使用直火加熱的大型銅製蒸餾器，在歐洛羅索（Oloroso）雪莉桶中熟成至少 15 年。",
+    "quality": "1865 年起由 Grant 家族經營的獨立酒廠，以濃郁的雪莉桶風格聞名；46% 裝瓶，風味比 40% 的酒更飽滿。",
     "peat": 0,
     "body": 4,
-    "flavors": ["雪莉", "柑橘", "巧克力", "乾果"],
+    "flavors": ["雪莉", "乾果", "巧克力", "辛香"],
     "notes": {
-      "nose": "橘子果醬、巧克力、香料",
-      "palate": "濃郁甜美，雪莉、橘皮與咖啡",
-      "finish": "中長，黑巧克力"
+      "nose": "葡萄乾、無花果、太妃糖與烤堅果",
+      "palate": "厚實濃郁，乾果、黑巧克力與肉桂",
+      "finish": "長，帶雪莉甜與一點煙燻橡木"
     },
     "serving": {
       "glass": "聞香杯（Glencairn）",
       "temperature": "室溫 18–20°C",
-      "water": "建議純飲或加 2–3 滴水",
+      "water": "46% 建議先純飲，再加約 5:1 的常溫水比較差異",
       "styles": ["純飲", "加水"],
-      "tip": "搭配黑巧克力一起吃，橘子香會更突出。"
+      "tip": "搭配黑巧克力或果乾一起吃，雪莉桶的甜會更明顯。"
     },
     "prices": [
-      { "channel": "家樂福", "price": 1880, "date": "2026-12" },
-      { "channel": "橡木桶洋酒", "price": 1950, "date": "2026-12" }
+      { "channel": "家樂福", "price": 2480, "date": "2026-12" },
+      { "channel": "橡木桶洋酒", "price": 2550, "date": "2026-12" },
+      { "channel": "精品酒專（平均）", "price": 2600, "date": "2026-12" }
     ],
     "reviews": [
-      { "user": "雪莉桶愛好者", "rating": 5, "text": "橘子巧克力的感覺，甜點酒首選。", "date": "2026-09-01" }
+      { "user": "雪莉桶愛好者", "rating": 5, "text": "雪莉味很足，乾果和巧克力一層層出來，這價位很划算。", "date": "2026-09-01" },
+      { "user": "老酒鬼阿德", "rating": 4, "text": "46 度喝起來很飽滿，加幾滴水更甜。", "date": "2026-11-02" }
     ],
-    "color": "#b86a2a",
     "beginner": false,
-    "featured": false
+    "featured": false,
+    "image": "./images/whiskies/10.jpg",
+    "credit": {"author":"Yoshee","license":"CC BY-SA 4.0","source":"https://commons.wikimedia.org/wiki/File:Glenfarclas_15y_bottle.jpg"}
   },
   {
     "id": 11,
@@ -457,9 +469,10 @@
       { "user": "海邊的酒杯", "rating": 4, "text": "溫和的海風感，很耐喝。", "date": "2026-10-15" },
       { "user": "老酒鬼阿德", "rating": 4, "text": "被低估的好酒。", "date": "2026-12-01" }
     ],
-    "color": "#d7a548",
     "beginner": false,
-    "featured": false
+    "featured": false,
+    "image": "./images/whiskies/11.jpg",
+    "credit": {"author":"Björn Rath","license":"Public domain","source":"https://commons.wikimedia.org/wiki/File:Oban_14yo.jpg"}
   },
   {
     "id": 12,
@@ -498,50 +511,52 @@
       { "user": "麥芽小白", "rating": 4, "text": "超順口，一點都不嗆。", "date": "2026-08-12" },
       { "user": "泥煤怪獸", "rating": 2, "text": "太淡了，不是我的菜。", "date": "2026-09-18" }
     ],
-    "color": "#efd27a",
     "beginner": true,
-    "featured": false
+    "featured": false,
+    "image": "./images/whiskies/12.jpg",
+    "credit": {"author":"Nebydlogop","license":"CC BY-SA 4.0","source":"https://commons.wikimedia.org/wiki/File:Auchentoshan_12.jpg"}
   },
   {
     "id": 13,
-    "name": "雲頂 10 年",
-    "nameEn": "Springbank 10 Year Old",
-    "distillery": "雲頂酒廠（Springbank）",
+    "name": "格蘭帝 15 年",
+    "nameEn": "Glen Scotia 15 Year Old",
+    "distillery": "格蘭帝酒廠（Glen Scotia）",
     "country": "蘇格蘭",
     "region": "坎貝爾鎮",
     "type": "單一麥芽",
-    "age": 10,
+    "age": 15,
     "abv": 46,
-    "cask": ["波本桶", "雪莉桶"],
-    "ingredients": "自家地板發麥的大麥、水、酵母",
-    "process": "從發麥、蒸餾到裝瓶都在酒廠內完成；採用 2.5 次蒸餾，不經冷凝過濾、不添加焦糖色。",
-    "quality": "家族經營、全程自製，產量少、愛好者眾多，常一瓶難求。",
-    "peat": 2,
+    "cask": ["美國橡木桶"],
+    "ingredients": "發芽大麥、水、酵母",
+    "process": "在美國橡木桶中熟成至少 15 年，不經冷凝過濾，以 46% 裝瓶。",
+    "quality": "坎貝爾鎮現存少數仍在運作的酒廠之一，酒標寫著「Rich & Smooth」，帶有港口小鎮的海風鹹感。",
+    "peat": 1,
     "body": 3,
-    "flavors": ["海鹽", "果香", "煙燻", "麥芽"],
+    "flavors": ["海鹽", "蜂蜜", "香草", "果香"],
     "notes": {
-      "nose": "海鹽、洋梨、淡淡煙燻與機油感",
-      "palate": "油潤，麥芽甜、香草與海風",
-      "finish": "長，鹹甜交錯"
+      "nose": "蜂蜜、香草、洋梨與淡淡海風",
+      "palate": "圓潤油滑，太妃糖、熱可可與一點鹹味",
+      "finish": "中長，鹹甜交錯"
     },
     "serving": {
       "glass": "聞香杯（Glencairn）",
       "temperature": "室溫 18–20°C",
-      "water": "46% 可加約 4:1 的水",
+      "water": "46% 可加約 4:1 的常溫水",
       "styles": ["純飲", "加水"],
-      "tip": "開瓶後放幾週，風味會更融合。"
+      "tip": "喝完舔一下嘴唇，試試能不能嚐到坎貝爾鎮招牌的鹹味。"
     },
     "prices": [
-      { "channel": "橡木桶洋酒", "price": 2680, "date": "2026-12" },
-      { "channel": "精品酒專（平均）", "price": 2900, "date": "2026-12" }
+      { "channel": "橡木桶洋酒", "price": 2350, "date": "2026-12" },
+      { "channel": "精品酒專（平均）", "price": 2450, "date": "2026-12" }
     ],
     "reviews": [
-      { "user": "老酒鬼阿德", "rating": 5, "text": "層次超多，每一口都不一樣。", "date": "2026-07-27" },
-      { "user": "海邊的酒杯", "rating": 4, "text": "鹹鹹的很有個性。", "date": "2026-11-09" }
+      { "user": "海邊的酒杯", "rating": 4, "text": "甜中帶鹹，很有海邊的感覺。", "date": "2026-11-09" },
+      { "user": "老酒鬼阿德", "rating": 4, "text": "比想像中順，想認識坎貝爾鎮可以從這支開始。", "date": "2026-07-27" }
     ],
-    "color": "#dcae52",
     "beginner": false,
-    "featured": false
+    "featured": false,
+    "image": "./images/whiskies/13.jpg",
+    "credit": {"author":"Keeezawa","license":"CC BY-SA 4.0","source":"https://commons.wikimedia.org/wiki/File:GlenScotia15yo.jpg"}
   },
   {
     "id": 14,
@@ -581,9 +596,10 @@
       { "user": "下班一杯", "rating": 4, "text": "便宜好喝的 Highball 基酒。", "date": "2026-06-02" },
       { "user": "Highball 控", "rating": 4, "text": "煙燻感剛好，調什麼都行。", "date": "2026-09-09" }
     ],
-    "color": "#c98a33",
     "beginner": true,
-    "featured": false
+    "featured": false,
+    "image": "./images/whiskies/14.jpg",
+    "credit": {"author":"Iceman7840","license":"CC BY-SA 3.0","source":"https://commons.wikimedia.org/wiki/File:Johnnie_Walker_Black_Label.jpg"}
   },
   {
     "id": 15,
@@ -623,9 +639,10 @@
       { "user": "日威迷", "rating": 5, "text": "水楢木的香氣真的很特別，難怪難買。", "date": "2026-05-30" },
       { "user": "小資品飲", "rating": 3, "text": "好喝但溢價太多。", "date": "2026-10-21" }
     ],
-    "color": "#d99a3c",
     "beginner": false,
-    "featured": true
+    "featured": true,
+    "image": "./images/whiskies/15.jpg",
+    "credit": {"author":"Look Sharp!","license":"CC BY-SA 3.0","source":"https://commons.wikimedia.org/wiki/File:The_Yamazaki_Single_Malt_Whisky_Aged_12_years.JPG"}
   },
   {
     "id": 16,
@@ -665,9 +682,10 @@
       { "user": "日威迷", "rating": 4, "text": "很優雅的花香，送禮很體面。", "date": "2026-08-18" },
       { "user": "麥芽小白", "rating": 4, "text": "非常柔順，家人也喜歡。", "date": "2026-11-25" }
     ],
-    "color": "#e3ad4c",
     "beginner": true,
-    "featured": true
+    "featured": true,
+    "image": "./images/whiskies/16.jpg",
+    "credit": {"author":"Indrajit Das","license":"CC BY-SA 4.0","source":"https://commons.wikimedia.org/wiki/File:Hibiki_Harmony_Whisky_01.tif"}
   },
   {
     "id": 17,
@@ -706,9 +724,10 @@
       { "user": "老酒鬼阿德", "rating": 5, "text": "小瓶大能量，CP 值很高。", "date": "2026-07-11" },
       { "user": "下班一杯", "rating": 3, "text": "純飲太烈了，加冰才剛好。", "date": "2026-10-30" }
     ],
-    "color": "#b8692b",
     "beginner": false,
-    "featured": false
+    "featured": false,
+    "image": "./images/whiskies/17.jpg",
+    "credit": {"author":"Dominic Lockyer","license":"CC BY 2.0","source":"https://commons.wikimedia.org/wiki/File:Nikka_Whisky_From_the_Barrel,_Japan.jpg"}
   },
   {
     "id": 18,
@@ -748,9 +767,10 @@
       { "user": "下班一杯", "rating": 4, "text": "芒果鳳梨味很明顯，支持國產！", "date": "2026-09-23" },
       { "user": "麥芽小白", "rating": 5, "text": "甜甜的好好喝，入門推薦。", "date": "2026-12-05" }
     ],
-    "color": "#e8b850",
     "beginner": true,
-    "featured": true
+    "featured": true,
+    "image": "./images/whiskies/18.jpg",
+    "credit": {"author":"othree","license":"CC BY 2.0","source":"https://commons.wikimedia.org/wiki/File:Kavalan_single_malt_whiskey.jpg"}
   },
   {
     "id": 19,
@@ -790,9 +810,10 @@
       { "user": "Highball 控", "rating": 4, "text": "焦糖甜很討喜，調酒好用。", "date": "2026-07-29" },
       { "user": "麥芽小白", "rating": 4, "text": "跟蘇格蘭完全不同，甜甜的。", "date": "2026-10-09" }
     ],
-    "color": "#c7782b",
     "beginner": true,
-    "featured": false
+    "featured": false,
+    "image": "./images/whiskies/19.jpg",
+    "credit": {"author":"Céréales Killer","license":"CC BY-SA 4.0","source":"https://commons.wikimedia.org/wiki/File:Maker%27s_Mark.jpg"}
   },
   {
     "id": 20,
@@ -831,8 +852,9 @@
       { "user": "老酒鬼阿德", "rating": 4, "text": "平價波本的標竿。", "date": "2026-08-03" },
       { "user": "Highball 控", "rating": 4, "text": "辛香比美格明顯。", "date": "2026-11-17" }
     ],
-    "color": "#c06f28",
     "beginner": true,
-    "featured": false
+    "featured": false,
+    "image": "./images/whiskies/20.jpg",
+    "credit": {"author":"Craiglduncan","license":"CC BY-SA 3.0","source":"https://commons.wikimedia.org/wiki/File:Buffalo_Trace.JPG"}
   }
 ]
