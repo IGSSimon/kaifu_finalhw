@@ -19,7 +19,8 @@ const pickListEl = document.querySelector('#pickList')
 const photoPreviewEl = document.querySelector('#photoPreview')
 const detailTitleEl = document.querySelector('#detailTitle')
 const detailBodyEl = document.querySelector('#detailBody')
-const glossaryListEl = document.querySelector('#glossaryList')
+const guideListEl = document.querySelector('#guideList')
+const guideIntroEl = document.querySelector('#guideIntro')
 const favCountEl = document.querySelector('#favCount')
 const toastBodyEl = document.querySelector('#toastBody')
 
@@ -54,25 +55,14 @@ function starsHTML(rating) {
 	return `<span class="stars" role="img" aria-label="${full} 顆星">${html}</span>`
 }
 
-// SVG 酒瓶插圖：依每支酒的 color 畫出酒液顏色，依類型改變瓶身寬度
-function bottleSVG(whisky, height = 150) {
-	const widthMap = { 單一麥芽: 34, 調和威士忌: 40, 波本威士忌: 44 }
-	const bw = widthMap[whisky.type] || 36
-	const x0 = 30 - bw / 2
-	const x1 = 30 + bw / 2
-	const color = /^#[0-9a-f]{6}$/i.test(whisky.color) ? whisky.color : '#d9a441'
-	return `
-	<svg class="bottle-svg" viewBox="0 0 60 140" height="${height}" aria-hidden="true" focusable="false">
-		<rect class="cap" x="23" y="2" width="14" height="12" rx="2" />
-		<rect class="glass" x="25" y="13" width="10" height="24" />
-		<path class="glass" d="M${x0} 56 Q${x0} 40 25 37 L35 37 Q${x1} 40 ${x1} 56 Z" />
-		<rect class="glass" x="${x0}" y="54" width="${bw}" height="82" rx="5" />
-		<rect x="${x0 + 3}" y="66" width="${bw - 6}" height="67" rx="3" fill="${color}" opacity="0.92" />
-		<rect class="label" x="${x0 + 5}" y="80" width="${bw - 10}" height="30" rx="2" />
-		<rect class="label-line" x="${x0 + 9}" y="86" width="${bw - 18}" height="3" rx="1" />
-		<rect class="label-line" x="${x0 + 11}" y="93" width="${bw - 22}" height="2" rx="1" />
-		<rect class="label-line" x="${x0 + 11}" y="99" width="${bw - 22}" height="2" rx="1" />
-	</svg>`
+// 酒瓶照片（Wikimedia Commons，授權標示見詳細頁與 README）
+// image 只接受 ./images/whiskies/數字.jpg，避免資料被改成奇怪的網址
+function bottleVisual(whisky, height = 150) {
+	const h = Number(height)
+	if (/^\.\/images\/whiskies\/\d+\.jpg$/.test(whisky.image)) {
+		return `<img class="bottle-photo" src="${whisky.image}" alt="${whisky.name} 酒瓶照片" height="${h}" loading="lazy" decoding="async" />`
+	}
+	return `<span class="bottle-photo bottle-photo-empty" style="height:${h}px" role="img" aria-label="尚無照片"><i class="bi bi-image" aria-hidden="true"></i></span>`
 }
 
 /* ---------- 三種狀態 ---------- */
@@ -139,7 +129,7 @@ function whiskyCardHTML(w, ctx) {
 	return `
 	<div class="${colClass} card-col">
 		<article class="whisky-card">
-			<div class="bottle-stage${rec ? ' has-badge' : ''}">${recBadge}${bottleSVG(w)}</div>
+			<div class="bottle-stage${rec ? ' has-badge' : ''}">${recBadge}${bottleVisual(w)}</div>
 			<div class="card-main">
 				<div>
 					<h3>${w.name}</h3>
@@ -195,7 +185,7 @@ function renderFeatured(list, myReviews) {
 			return `
 			<div class="swiper-slide h-auto">
 				<button type="button" class="featured-slide" data-detail-id="${w.id}">
-					${bottleSVG(w, 120)}
+					${bottleVisual(w, 120)}
 					<span>
 						<span class="slide-title">${w.name}</span>
 						<span class="d-block small text-soft mb-2">${w.region}，${w.type}</span>
@@ -231,7 +221,7 @@ function renderDetail(w, ctx) {
 	detailTitleEl.textContent = w.name
 	detailBodyEl.innerHTML = `
 	<div class="detail-hero">
-		<div class="text-center">${bottleSVG(w, 160)}</div>
+		<div class="text-center">${bottleVisual(w, 160)}<p class="photo-credit" data-photo-credit></p></div>
 		<div>
 			<p class="name-en mb-1">${w.nameEn}</p>
 			<div class="chip-list mb-2">
@@ -318,7 +308,24 @@ function renderDetail(w, ctx) {
 		</div>
 	</div>`
 
+	renderPhotoCredit(w)
 	renderReviewPane(w, ctx)
+}
+
+// 照片出處（CC 授權規定要標作者與授權）：作者名稱來自外部，用 textContent 填入
+function renderPhotoCredit(w) {
+	const creditEl = detailBodyEl.querySelector('[data-photo-credit]')
+	if (!w.image || !w.credit) {
+		creditEl.remove()
+		return
+	}
+	const link = createEl('a', '', `${w.credit.author}／${w.credit.license}`)
+	if (/^https:\/\/commons\.wikimedia\.org\//.test(w.credit.source)) {
+		link.href = w.credit.source
+		link.target = '_blank'
+		link.rel = 'noopener'
+	}
+	creditEl.append('照片：', link, '（Wikimedia Commons）')
 }
 
 // 評論分頁：使用者內容全部用 textContent
@@ -416,7 +423,7 @@ function renderPickList(list, selectedId) {
 		.map(
 			(w) => `
 			<button type="button" class="pick-item" role="radio" data-pick-id="${w.id}" aria-checked="${w.id === selectedId}">
-				${bottleSVG(w, 40)}
+				${bottleVisual(w, 40)}
 				<span class="flex-fill">
 					<span class="d-block">${w.name}</span>
 					<span class="small">${w.nameEn}</span>
@@ -450,7 +457,7 @@ function renderTastings(tastings, whiskyMap) {
 			thumb.alt = `${w ? w.name : '酒款'}的品飲照片`
 		} else {
 			thumb = createEl('div', 'record-thumb')
-			if (w) thumb.innerHTML = bottleSVG(w, 80)
+			if (w) thumb.innerHTML = bottleVisual(w, 80)
 		}
 
 		const body = createEl('div')
@@ -566,21 +573,70 @@ function renderRecommendations(recs, ctx) {
 	)
 }
 
-/* ---------- 名詞辭典 ---------- */
+/* ---------- 威士忌入門指南 ---------- */
 
-function renderGlossary(list) {
-	glossaryListEl.innerHTML = ''
-	if (list.length === 0) {
-		glossaryListEl.innerHTML = '<p class="text-soft">查無這個名詞</p>'
+// 一個名詞：一句話重點 → 多知道一點 → 在本站試試（選填）
+function guideTermEl(t, chapterTitle = '') {
+	const item = createEl('article', 'guide-term')
+	if (chapterTitle) item.append(createEl('p', 'guide-term-chapter', chapterTitle))
+	const h = createEl('h4', '', t.term)
+	if (t.en) h.append(createEl('span', 'en', t.en))
+	item.append(h, createEl('p', 'guide-short', t.short))
+	if (t.detail) item.append(createEl('p', 'guide-detail', t.detail))
+	if (t.try) {
+		const tip = createEl('p', 'guide-try')
+		tip.append(createEl('span', 'guide-try-label', '在本站試試'), document.createTextNode(t.try))
+		item.append(tip)
+	}
+	return item
+}
+
+// 章節用 Bootstrap Accordion，照學習順序排；同時只展開一章，避免抽屜太長
+function renderGuide(data) {
+	guideIntroEl.textContent = data.intro
+	guideListEl.innerHTML = ''
+	if (data.chapters.length === 0) {
+		guideListEl.innerHTML = '<p class="text-soft">目前沒有指南內容</p>'
 		return
 	}
-	list.forEach((g) => {
-		const item = createEl('div', 'glossary-item')
-		const h = createEl('h3', '', g.term)
-		h.append(createEl('span', 'en', g.en))
-		item.append(h, createEl('p', 'mb-0 small', g.desc))
-		glossaryListEl.append(item)
+	const acc = createEl('div', 'accordion guide-accordion')
+	acc.id = 'guideAccordion'
+	data.chapters.forEach((c, i) => {
+		const bodyId = `guide-ch-${i + 1}`
+		const item = createEl('div', 'accordion-item')
+		const header = createEl('h3', 'accordion-header')
+		const btn = createEl('button', 'accordion-button collapsed')
+		btn.type = 'button'
+		btn.setAttribute('data-bs-toggle', 'collapse')
+		btn.setAttribute('data-bs-target', `#${bodyId}`)
+		btn.setAttribute('aria-expanded', 'false')
+		btn.setAttribute('aria-controls', bodyId)
+		const head = createEl('span', 'guide-ch-head')
+		const title = createEl('span', 'guide-ch-title')
+		title.append(createEl('span', 'guide-ch-no', String(i + 1).padStart(2, '0')), document.createTextNode(c.title))
+		head.append(title, createEl('span', 'guide-ch-goal', `學完你會：${c.goal}`), createEl('span', 'guide-ch-count', `${c.terms.length} 個名詞`))
+		btn.append(head)
+		header.append(btn)
+		const collapse = createEl('div', 'accordion-collapse collapse')
+		collapse.id = bodyId
+		collapse.setAttribute('data-bs-parent', '#guideAccordion')
+		const body = createEl('div', 'accordion-body')
+		c.terms.forEach((t) => body.append(guideTermEl(t)))
+		collapse.append(body)
+		item.append(header, collapse)
+		acc.append(item)
 	})
+	guideListEl.append(acc)
+}
+
+function renderGuideResults(hits) {
+	guideListEl.innerHTML = ''
+	if (hits.length === 0) {
+		guideListEl.innerHTML = '<p class="text-soft">查無這個名詞，換個關鍵字試試</p>'
+		return
+	}
+	guideListEl.append(createEl('p', 'guide-result-count', `找到 ${hits.length} 個名詞`))
+	hits.forEach((t) => guideListEl.append(guideTermEl(t, t.chapterTitle)))
 }
 
 /* ---------- Toast 與動畫 ---------- */

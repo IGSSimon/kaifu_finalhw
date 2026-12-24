@@ -6,7 +6,7 @@
 
 const DATA_PATHS = {
 	whiskies: './data/whiskies.json',
-	glossary: './data/glossary.json',
+	guide: './data/guide.json',
 }
 
 const STORE_KEYS = {
@@ -23,10 +23,15 @@ async function fetchWhiskies() {
 	return res.data.map(normalizeWhisky)
 }
 
-// 讀取名詞辭典
-async function fetchGlossary() {
-	const res = await axios.get(DATA_PATHS.glossary)
-	return Array.isArray(res.data) ? res.data : []
+// 讀取威士忌入門指南（章節 → 名詞）
+async function fetchGuide() {
+	const res = await axios.get(DATA_PATHS.guide)
+	const data = res.data || {}
+	const chapters = (Array.isArray(data.chapters) ? data.chapters : []).map((c) => ({
+		...c,
+		terms: Array.isArray(c.terms) ? c.terms : [],
+	}))
+	return { intro: data.intro || '', chapters }
 }
 
 // 資料整理：確保數字是數字、陣列是陣列，後面計算才不會出錯
@@ -42,6 +47,8 @@ function normalizeWhisky(raw) {
 		flavors: Array.isArray(raw.flavors) ? raw.flavors : [],
 		prices: (raw.prices || []).map((p) => ({ ...p, price: Number(p.price) || 0 })),
 		reviews: (raw.reviews || []).map((r) => ({ ...r, rating: Number(r.rating) || 0 })),
+		image: raw.image || '', // 酒瓶照片路徑，沒有時是空字串
+		credit: raw.credit || null,
 		notes: raw.notes || {},
 		serving: raw.serving || {},
 	}

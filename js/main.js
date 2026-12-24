@@ -6,7 +6,7 @@
 /* ---------- 全域狀態 ---------- */
 let whiskies = [] // 酒款（唯讀，來自 JSON）
 let whiskyMap = {} // id → 酒款，方便查找
-let glossaryTerms = [] // 名詞辭典
+let guideData = { intro: '', chapters: [] } // 威士忌入門指南
 let favorites = loadStore(STORE_KEYS.favorites, [])
 let myReviews = loadStore(STORE_KEYS.reviews, [])
 let tastings = loadStore(STORE_KEYS.tastings, [])
@@ -69,13 +69,13 @@ async function init() {
 		renderEmpty(recommendListEl, { icon: 'bi-wifi-off', title: '暫時無法推薦', desc: '酒款資料載入失敗。' })
 	}
 
-	// 名詞辭典失敗不影響主功能
+	// 入門指南失敗不影響主功能
 	try {
-		glossaryTerms = await fetchGlossary()
-		renderGlossary(glossaryTerms)
+		guideData = await fetchGuide()
+		renderGuide(guideData)
 	} catch (err) {
 		console.error(err)
-		glossaryListEl.innerHTML = '<p class="text-soft">名詞辭典載入失敗</p>'
+		guideListEl.innerHTML = '<p class="text-soft">入門指南載入失敗</p>'
 	}
 }
 
@@ -448,10 +448,19 @@ tastingFormEl.addEventListener('submit', (e) => {
 })
 document.querySelector('#tastingCancel').addEventListener('click', resetTastingForm)
 
-// 名詞辭典搜尋
-document.querySelector('#glossarySearch').addEventListener('input', (e) => {
+// 入門指南搜尋：有關鍵字時改成列出所有符合的名詞，清空就回到章節
+document.querySelector('#guideSearch').addEventListener('input', (e) => {
 	const kw = e.target.value.trim().toLowerCase()
-	renderGlossary(glossaryTerms.filter((g) => `${g.term} ${g.en} ${g.desc}`.toLowerCase().includes(kw)))
+	if (!kw) {
+		renderGuide(guideData)
+		return
+	}
+	const hits = guideData.chapters.flatMap((c) =>
+		c.terms
+			.filter((t) => `${t.term} ${t.en} ${t.short} ${t.detail}`.toLowerCase().includes(kw))
+			.map((t) => ({ ...t, chapterTitle: c.title })),
+	)
+	renderGuideResults(hits)
 })
 
 // 清除我的資料

@@ -52,8 +52,8 @@
 						</li>
 						<li class="nav-item"><a class="nav-link" href="#recommend">為你推薦</a></li>
 						<li class="nav-item ms-lg-2">
-							<button class="btn btn-outline-amber btn-sm" type="button" data-bs-toggle="offcanvas" data-bs-target="#glossary">
-								<i class="bi bi-book" aria-hidden="true"></i> 名詞小辭典
+							<button class="btn btn-outline-amber btn-sm" type="button" data-bs-toggle="offcanvas" data-bs-target="#guide">
+								<i class="bi bi-book" aria-hidden="true"></i> 入門指南
 							</button>
 						</li>
 					</ul>
@@ -280,15 +280,16 @@
 			</div>
 		</div>
 
-		<!-- ========== 名詞小辭典 Offcanvas ========== -->
-		<div class="offcanvas offcanvas-end" tabindex="-1" id="glossary" aria-labelledby="glossaryTitle">
+		<!-- ========== 威士忌入門指南 Offcanvas ========== -->
+		<div class="offcanvas offcanvas-end guide-offcanvas" tabindex="-1" id="guide" aria-labelledby="guideTitle">
 			<div class="offcanvas-header">
-				<h2 class="offcanvas-title h5" id="glossaryTitle">名詞小辭典</h2>
+				<h2 class="offcanvas-title h5" id="guideTitle">威士忌入門指南</h2>
 				<button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="關閉"></button>
 			</div>
 			<div class="offcanvas-body">
-				<input type="search" id="glossarySearch" class="form-control mb-3" placeholder="搜尋名詞" aria-label="搜尋名詞" />
-				<div id="glossaryList"></div>
+				<p class="guide-intro" id="guideIntro"></p>
+				<input type="search" id="guideSearch" class="form-control mb-3" placeholder="搜尋名詞，例如：泥煤、雪莉桶" aria-label="搜尋名詞" />
+				<div id="guideList"></div>
 			</div>
 		</div>
 

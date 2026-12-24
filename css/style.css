@@ -434,24 +434,33 @@ header[id] {
 	color: var(--c-line);
 }
 
-/* SVG 酒瓶插圖 */
-.bottle-svg {
+/* 真實酒瓶照片（Wikimedia Commons）：固定高度、寬度依比例，不裁切 */
+.bottle-photo {
 	display: block;
-	filter: drop-shadow(0 10px 18px var(--c-shadow));
+	width: auto;
+	max-width: 100%;
+	margin-inline: auto;
+	object-fit: contain;
+	border-radius: var(--radius-2);
+	box-shadow: 0 10px 18px var(--c-shadow);
 }
-.bottle-svg .glass {
-	fill: var(--c-glass);
-	stroke: var(--c-glass-line);
+/* 資料缺照片時的備用框（目前 20 支都有照片） */
+.bottle-photo-empty {
+	display: grid;
+	place-items: center;
+	aspect-ratio: 1 / 2.4;
+	background: var(--c-surface-2);
+	color: var(--c-ink-soft);
 }
-.bottle-svg .label {
-	fill: var(--c-ink);
+.photo-credit {
+	margin: 0.5rem 0 0;
+	font-size: 0.7rem;
+	line-height: 1.4;
+	color: var(--c-ink-soft);
+	overflow-wrap: anywhere;
 }
-.bottle-svg .label-line {
-	fill: var(--c-ground);
-	opacity: 0.55;
-}
-.bottle-svg .cap {
-	fill: var(--c-surface-2);
+.photo-credit a {
+	color: inherit;
 }
 
 /* 狀態提示 */
@@ -781,21 +790,111 @@ header[id] {
 	border-radius: var(--radius-2);
 	background: var(--c-amber-tint);
 }
-.glossary-item {
-	padding: 0.85rem 0;
+/* 威士忌入門指南：桌機加寬抽屜，章節用 Accordion */
+.guide-offcanvas {
+	--bs-offcanvas-width: min(520px, 100vw);
+}
+.guide-intro {
+	font-size: 0.875rem;
+	line-height: 1.7;
+	color: var(--c-ink-soft);
+}
+.guide-accordion {
+	--bs-accordion-bg: var(--c-surface);
+	--bs-accordion-color: var(--c-ink);
+	--bs-accordion-border-color: var(--c-line);
+	--bs-accordion-border-radius: var(--radius-2);
+	--bs-accordion-inner-border-radius: var(--radius-2);
+	--bs-accordion-btn-color: var(--c-ink);
+	--bs-accordion-btn-bg: var(--c-surface);
+	--bs-accordion-active-color: var(--c-ink);
+	--bs-accordion-active-bg: var(--c-surface-2);
+	--bs-accordion-btn-focus-box-shadow: 0 0 0 0.2rem var(--c-amber-tint);
+	--bs-accordion-btn-padding-y: 0.85rem;
+	--bs-accordion-body-padding-y: 0.25rem;
+}
+/* 展開箭頭改用遮罩上色，顏色才能跟著 token 走 */
+.guide-accordion .accordion-button::after {
+	background-image: none;
+	background-color: var(--c-amber);
+	-webkit-mask: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e") center / contain no-repeat;
+	mask: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e") center / contain no-repeat;
+}
+.guide-ch-head {
+	display: grid;
+	gap: 0.2rem;
+	padding-right: 0.75rem;
+}
+.guide-ch-title {
+	font-family: var(--f-head);
+	font-size: 1.05rem;
+	font-weight: 700;
+}
+.guide-ch-no {
+	margin-right: 0.6rem;
+	color: var(--c-amber);
+	font-family: var(--f-head);
+}
+.guide-ch-goal {
+	font-size: 0.8rem;
+	line-height: 1.5;
+	color: var(--c-ink-soft);
+}
+.guide-ch-count {
+	font-size: 0.75rem;
+	color: var(--c-amber);
+}
+.guide-term {
+	padding: 0.9rem 0;
 	border-bottom: 1px solid var(--c-line);
 }
-.glossary-item h3 {
-	font-size: 1rem;
-	font-family: var(--f-body);
-	font-weight: 700;
-	margin: 0;
+.guide-term:last-child {
+	border-bottom: 0;
 }
-.glossary-item .en {
-	color: var(--c-ink-soft);
-	font-weight: 400;
-	font-size: 0.85rem;
+.guide-term h4 {
+	margin: 0 0 0.3rem;
+	font-family: var(--f-body);
+	font-size: 1rem;
+	font-weight: 700;
+}
+.guide-term .en {
 	margin-left: 0.4rem;
+	font-size: 0.8rem;
+	font-weight: 400;
+	color: var(--c-ink-soft);
+}
+.guide-short {
+	margin: 0 0 0.35rem;
+	font-size: 0.9rem;
+	color: var(--c-amber-strong);
+}
+.guide-detail {
+	margin: 0;
+	font-size: 0.85rem;
+	line-height: 1.75;
+	color: var(--c-ink-soft);
+}
+.guide-try {
+	margin: 0.55rem 0 0;
+	padding: 0.5rem 0.7rem;
+	font-size: 0.8rem;
+	line-height: 1.6;
+	border-radius: var(--radius-2);
+	background: var(--c-amber-tint);
+}
+.guide-try-label {
+	display: block;
+	font-weight: 700;
+	color: var(--c-amber);
+}
+.guide-term-chapter {
+	margin: 0 0 0.2rem;
+	font-size: 0.72rem;
+	color: var(--c-amber);
+}
+.guide-result-count {
+	font-size: 0.8rem;
+	color: var(--c-ink-soft);
 }
 .toast {
 	background: var(--c-surface-2);
@@ -835,7 +934,7 @@ header[id] {
 		border-right: 1px solid var(--c-line);
 		border-radius: var(--radius-1) 0 0 var(--radius-1);
 	}
-	.whisky-card .bottle-svg {
+	.whisky-card .bottle-photo {
 		height: 104px;
 	}
 	/* 手機的酒瓶欄只有 88px：標籤改放在酒瓶上方，不蓋住瓶身 */
