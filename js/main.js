@@ -347,8 +347,10 @@ function renderTastingSection() {
 function renderRecommendSection() {
 	if (whiskies.length === 0) return
 	const profile = buildProfile(whiskies, favorites, myReviews, tastings)
+	const recs = recommendWhiskies(whiskies, profile, myReviews)
 	renderProfile(profile)
-	renderRecommendations(recommendWhiskies(whiskies, profile, myReviews), getCtx())
+	renderRecommendNote(profile, recs.length)
+	renderRecommendations(recs, getCtx())
 }
 
 /* ---------- 年齡確認 ---------- */

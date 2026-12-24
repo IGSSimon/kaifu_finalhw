@@ -656,6 +656,37 @@ header[id] {
 	color: var(--c-ink-soft);
 }
 
+/* 推薦卡：酒瓶左上角的排名＋契合度標籤 */
+.whisky-card .bottle-stage {
+	position: relative;
+}
+.rec-badge {
+	position: absolute;
+	top: 0.6rem;
+	left: 0.6rem;
+	display: flex;
+	flex-direction: column;
+	gap: 0.1rem;
+	padding: 0.3rem 0.55rem;
+	border-radius: var(--radius-2);
+	background: var(--c-amber);
+	color: var(--c-amber-ink);
+	font-size: 0.8rem;
+	font-weight: 700;
+	line-height: 1.2;
+	box-shadow: 0 2px 8px var(--c-shadow);
+}
+.rec-rank {
+	font-family: var(--f-head);
+	font-size: 1.05rem;
+}
+.rec-reasons-title {
+	margin: 0 0 0.2rem;
+	font-size: 0.8rem;
+	font-weight: 700;
+	color: var(--c-amber);
+}
+
 /* =========================================================
    10. Modal / Tabs / Offcanvas / Toast
    ========================================================= */
@@ -806,6 +837,22 @@ header[id] {
 	}
 	.whisky-card .bottle-svg {
 		height: 104px;
+	}
+	/* 手機的酒瓶欄只有 88px：標籤改放在酒瓶上方，不蓋住瓶身 */
+	.whisky-card .bottle-stage.has-badge {
+		align-content: start;
+		gap: 0.5rem;
+		padding-top: 0.6rem;
+	}
+	.rec-badge {
+		position: static;
+		align-items: center;
+		text-align: center;
+		padding: 0.3rem 0.4rem;
+		font-size: 0.7rem;
+	}
+	.rec-rank {
+		font-size: 0.95rem;
 	}
 	.whisky-card .card-main {
 		min-width: 0;

@@ -97,7 +97,7 @@ function recommendWhiskies(whiskies, profile, myReviews, limit = 6) {
 			.map((w) => ({
 				whisky: w,
 				match: null,
-				reasons: ['新手友善、口感柔和', `平均 ${getAverageRating(w, myReviews).avg.toFixed(1)} 星`],
+				reasons: ['新手友善、口感柔和', `風味：${w.flavors.slice(0, 3).join('、')}`],
 			}))
 			.sort((a, b) => getAverageRating(b.whisky, myReviews).avg - getAverageRating(a.whisky, myReviews).avg)
 			.slice(0, limit)

@@ -12,6 +12,7 @@ const resultCountEl = document.querySelector('#resultCount')
 const featuredListEl = document.querySelector('#featuredList')
 const favoriteListEl = document.querySelector('#favoriteList')
 const recommendListEl = document.querySelector('#recommendList')
+const recommendNoteEl = document.querySelector('#recommendNote')
 const profilePanelEl = document.querySelector('#profilePanel')
 const tastingListEl = document.querySelector('#tastingList')
 const pickListEl = document.querySelector('#pickList')
@@ -116,9 +117,20 @@ function whiskyCardHTML(w, ctx) {
 	const rec = ctx.recMap ? ctx.recMap[w.id] : null
 	const colClass = ctx.colClass || 'col-12 col-sm-6 col-lg-4 col-xl-3'
 
+	// 推薦卡：酒瓶左上角放排名＋契合度（新手推薦沒有排名），內文放推薦理由
+	const recBadge = rec
+		? `<span class="rec-badge">${
+				rec.match === null
+					? '<span class="rec-match">新手推薦</span>'
+					: `<span class="rec-rank">No.${rec.rank}</span><span class="rec-match">契合度 ${rec.match}%</span>`
+			}</span>`
+		: ''
+
 	const recBlock = rec
-		? `<p class="mb-0">${rec.match === null ? '<span class="chip chip-amber">新手推薦</span>' : `<span class="match">契合度 ${rec.match}%</span>`}</p>
-		   <ul class="reason-list">${rec.reasons.map((r) => `<li>${r}</li>`).join('')}</ul>`
+		? `<div class="rec-reasons">
+			   <p class="rec-reasons-title">推薦理由</p>
+			   <ul class="reason-list">${rec.reasons.map((r) => `<li>${r}</li>`).join('')}</ul>
+		   </div>`
 		: `<div class="chip-list">${w.flavors
 				.slice(0, 3)
 				.map((f) => `<span class="chip">${f}</span>`)
@@ -127,7 +139,7 @@ function whiskyCardHTML(w, ctx) {
 	return `
 	<div class="${colClass} card-col">
 		<article class="whisky-card">
-			<div class="bottle-stage">${bottleSVG(w)}</div>
+			<div class="bottle-stage${rec ? ' has-badge' : ''}">${recBadge}${bottleSVG(w)}</div>
 			<div class="card-main">
 				<div>
 					<h3>${w.name}</h3>
@@ -518,6 +530,22 @@ function renderProfile(profile) {
 		</div>`
 }
 
+// 推薦區標題下的說明：依「有沒有偏好資料」切換，讓使用者知道下面的酒是怎麼來的
+function renderRecommendNote(profile, recCount) {
+	const { favorites, reviews, tastings } = profile.counts
+	const hasData = favorites + reviews + tastings > 0
+
+	if (profile.isCold && !hasData) {
+		recommendNoteEl.textContent = `你還沒有收藏或評分，先推薦 ${recCount} 支新手入門款；收藏或評分後，會改依你的口味推薦。`
+	} else if (profile.isCold) {
+		recommendNoteEl.textContent = `還看不出你喜歡的口味（需要收藏，或給 4 星以上的評分），先推薦 ${recCount} 支新手入門款。`
+	} else if (recCount === 0) {
+		recommendNoteEl.textContent = `依你的收藏 ${favorites} 支、評論 ${reviews} 則、紀錄 ${tastings} 筆計算口味輪廓。`
+	} else {
+		recommendNoteEl.textContent = `依你的收藏 ${favorites} 支、評論 ${reviews} 則、紀錄 ${tastings} 筆，挑出最合你口味的 ${recCount} 支，依契合度排序。`
+	}
+}
+
 function renderRecommendations(recs, ctx) {
 	if (recs.length === 0) {
 		renderEmpty(recommendListEl, {
@@ -528,8 +556,8 @@ function renderRecommendations(recs, ctx) {
 		return
 	}
 	const recMap = {}
-	recs.forEach((r) => {
-		recMap[r.whisky.id] = r
+	recs.forEach((r, i) => {
+		recMap[r.whisky.id] = { ...r, rank: i + 1 } // recs 已依契合度排序，順序就是排名
 	})
 	renderWhiskyGrid(
 		recommendListEl,
